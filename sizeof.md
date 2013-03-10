@@ -1,1 +1,1 @@
-sizeof - Alias of [count]\()
+sizeof - Alias of [[count]]()
