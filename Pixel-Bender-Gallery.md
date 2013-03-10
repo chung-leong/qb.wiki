@@ -70,3 +70,30 @@
 **Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/05/06/pixel-bender-complex-circle-pattern/)
 ***
 
+![Cross Stitch](images/cross-stitch.correct.png)
+
+**Name:** Cross Stitch
+
+**Description:** Applies a cross stitch style effect to the source image.
+
+**Creator:** [ferrisb312](http://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=1775023)
+***
+
+![Crystallize](images/crystallize.correct.png)
+
+**Name:** Crystallize
+
+**Description:** Crystallize filter
+
+**Creator:** [Petri Leskinen](http://www.flickr.com/photos/pixelero/2191647475/)
+***
+
+![Cubes03](images/cubes-03.correct.png)
+
+**Name:** Cubes03
+
+**Description:** Sphere section
+
+**Creator:** [omino](http://omino.com/pixelblog/2008/10/22/pixel-bender-a-dicing-sphere/)
+***
+
