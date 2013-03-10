@@ -115,6 +115,24 @@
 **Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
 ***
 
+![Outline](images/outline.correct.png)
+
+**Name:** Outline
+
+**Description:** This filter abstract outline like pencils.
+
+**Creator:** [Shogo Kimura](https://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=2277526)
+***
+
+![Radial Caleidoscope](images/radial-caleidoscope.correct.png)
+
+**Name:** Radial Caleidoscope
+
+**Description:** Caleidoscope-effect for radial reflection
+
+**Creator:** [Petri Leskinen](http://192.150.16.67/cfusion/exchange/index.cfm?event=extensionDetail&loc=en_us&extid=1703523)
+***
+
 ![Random Pixelation](images/random-pixelation.correct.png)
 
 **Name:** Random Pixelation
