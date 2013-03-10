@@ -1,3 +1,12 @@
+![AsciiMii](images/asciimii.correct.png)
+
+**Name:** AsciiMii
+
+**Description:** Filter to mimic the TEXTp effect from YouTube's 2010 April Fools joke
+
+**Creator:** [Richard Zurad](http://www.greyboxware.com)
+***
+
 ![Bezier Aligner](images/bezier-aligner.correct.png)
 
 **Name:** Bezier Aligner
