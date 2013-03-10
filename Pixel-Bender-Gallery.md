@@ -151,6 +151,15 @@
 **Creator:** [Alan Ross](http://lab.adjazent.com/2009/01/09/more-pixel-bender/)
 ***
 
+![Posterize](images/posterize.correct.png)
+
+**Name:** Posterize
+
+**Description:** Creates a poster-effect by mapping an image to a palette of 2 to 8 specified colors
+
+**Creator:** [Petri Leskinen](http://192.150.16.67/cfusion/exchange/index.cfm?event=extensionDetail&loc=en_us&extid=1760025)
+***
+
 ![Radial Caleidoscope](images/radial-caleidoscope.correct.png)
 
 **Name:** Radial Caleidoscope
