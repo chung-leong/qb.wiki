@@ -1,117 +1,117 @@
 # QB Manual
 
-* [Introduction](Introduction)
-* [Installation](install-intro)
-* [Configuration](config)
-* [Pixel Bender](pixel-bender-intro)
-* [Compilation](compile-intro)
-* [Differences between PHP and PHP+QB](language-differences)
-* [Types] (type-intro)
-  * [Type declaration syntax](type-declaration)
-  * [Type promotion](type-promotion)
-  * [Behavior of arrays in QB](array-intro)
-* [Intrinsic functions](intrinsic-intro)
+* [[Introduction]]
+* [[Installation]]
+* [[Configuration]]
+* [[Pixel Bender]]
+* [[Compilation]]
+* [[Differences between PHP and PHP+QB]]
+* [[Types]]
+  * [[Type declaration syntax]]
+  * [[Type promotion]]
+  * [[Behavior of arrays in QB]]
+* [[Intrinsic functions]]
   * Array functions
-     * [any](intrinsic-any)
-     * [all](intrinsic-all)
-     * [array_pop](intrinsic-array_pop)
-     * [array_pos](intrinsic-array_pos)
-     * [array_push](intrinsic-array_push)
-     * [array_product](intrinsic-array_product)
-     * [array_reverse](intrinsic-array_reverse)
-     * [array_rpos](intrinsic-array_rpos)
-     * [array_shift](intrinsic-array_shift)
-     * [array_search](intrinsic-array_search)
-     * [array_slice](intrinsic-array_slice)
-     * [array_splice](intrinsic-array_splice)
-     * [array_sum](intrinsic-array_sum)
-     * [count](intrinsic-count)
-     * [equal](intrinsic-equal)
-     * [greater_than](intrinsic-greater_than)
-     * [greater_than_equal](intrinsic-greater_than_equal)
-     * [in_array](intrinsic-in_array)
-     * [less_than](intrinsic-less_than)
-     * [less_than_equal](intrinsic-less_than_equal)
-     * [not](intrinsic-not)
-     * [not_equal](intrinsic-not_equal)
-     * [rsort](intrinsic-rsort)
-     * [sort](intrinsic-sort)
-     * [sizeof](intrinsic-sizeof)
+     * [[any]]
+     * [[all]]
+     * [[array_pop]]
+     * [[array_pos]]
+     * [[array_push]]
+     * [[array_product]]
+     * [[array_reverse]]
+     * [[array_rpos]]
+     * [[array_shift]]
+     * [[array_search]]
+     * [[array_slice]]
+     * [[array_splice]]
+     * [[array_sum]]
+     * [[count]]
+     * [[equal]]
+     * [[greater_than]]
+     * [[greater_than_equal]]
+     * [[in_array]]
+     * [[less_than]]
+     * [[less_than_equal]]
+     * [[not]]
+     * [[not_equal]]
+     * [[rsort]]
+     * [[sort]]
+     * [[sizeof]]
   * General mathematic function
-     * [abs](intrinsic-abs)
-     * [ceil](intrinsic-ceil)
-     * [clamp](intrinsic-clamp)
-     * [deg2rad](intrinsic-deg2rad)
-     * [floor](intrinsic-floor)
-     * [fract](intrinsic-fract)
-     * [hypot](intrinsic-hypot)
-     * [inv_sqrt](intrinsic-inv_sqrt)
-     * [is_finite](intrinsic-is_finite)
-     * [is_infinite](intrinsic-is_infinite)
-     * [is_nan](intrinsic-is_nan)
-     * [max](intrinsic-max)
-     * [min](intrinsic-min)
-     * [mix](intrinsic-mix)
-     * [rad2deg](intrinsic-rad2deg)
-     * [round](intrinsic-round)
-     * [sign](intrinsic-sign)
-     * [sqrt](intrinsic-sqrt)
-     * [step](intrinsic-step)
-     * [smooth_step](intrinsic-smooth_step)
+     * [[abs]]
+     * [[ceil]]
+     * [[clamp]]
+     * [[deg2rad]]
+     * [[floor]]
+     * [[fract]]
+     * [[hypot]]
+     * [[inv_sqrt]]
+     * [[is_finite]]
+     * [[is_infinite]]
+     * [[is_nan]]
+     * [[max]]
+     * [[min]]
+     * [[mix]]
+     * [[rad2deg]]
+     * [[round]]
+     * [[sign]]
+     * [[sqrt]]
+     * [[step]]
+     * [[smooth_step]]
   * Image sampling functions
-     * [sample_nearest](intrinsic-sample_nearest)
-     * [sample_bilinear](intrinsic-sample_bilinear)
+     * [[sample_nearest]]
+     * [[sample_bilinear]]
   * Logarithmic and Exponential functions
-     * [exp](intrinsic-exp)
-     * [exp2](intrinsic-exp2)
-     * [expm1](intrinsic-expm1)
-     * [log](intrinsic-log)
-     * [log10](intrinsic-log10)
-     * [log1p](intrinsic-log1p)
-     * [log2](intrinsic-log2)
-     * [pow](intrinsic-pow)
+     * [[exp]]
+     * [[exp2]]
+     * [[expm1]]
+     * [[log]]
+     * [[log10]]
+     * [[log1p]]
+     * [[log2]]
+     * [[pow]]
   * Matrix functions
-     * [cross](intrinsic-cross)
-     * [distance](intrinsic-distance)
-     * [dot](intrinsic-dot)
-     * [faceforward](intrinsic-faceforward)
-     * [length](intrinsic-length)
-     * [mm_mult](intrinsic-mm_mult)
-     * [mv_mult](intrinsic-mv_mult)
-     * [normalize](intrinsic-normalize)
-     * [reflect](intrinsic-reflect)
-     * [refract](intrinsic-refract)
-     * [vm_mult](intrinsic-vm_mult)
+     * [[cross]]
+     * [[distance]]
+     * [[dot]]
+     * [[faceforward]]
+     * [[length]]
+     * [[mm_mult]]
+     * [[mv_mult]]
+     * [[normalize]]
+     * [[reflect]]
+     * [[refract]]
+     * [[vm_mult]]
   * Miscellaneous functions 
-     * [define](intrinsic-define)
-     * [defined](intrinsic-defined)
+     * [[define]]
+     * [[defined]]
   * Trigonometric functions
-     * [acos](intrinsic-acos)
-     * [acosh](intrinsic-acosh)
-     * [asin](intrinsic-asin)
-     * [asinh](intrinsic-asinh)
-     * [atan](intrinsic-atan)
-     * [atan2](intrinsic-atan2)
-     * [atanh](intrinsic-atanh)
-     * [cos](intrinsic-cos)
-     * [cosh](intrinsic-cosh)
-     * [sin](intrinsic-sin)
-     * [sinh](intrinsic-sinh)
-     * [sin](intrinsic-sin)
-     * [tan](intrinsic-tan)
-     * [tanh](intrinsic-tanh)
+     * [[acos]]
+     * [[acosh]]
+     * [[asin]]
+     * [[asinh]]
+     * [[atan]]
+     * [[atan2]]
+     * [[atanh]]
+     * [[cos]]
+     * [[cosh]]
+     * [[sin]]
+     * [[sinh]]
+     * [[sin]]
+     * [[tan]]
+     * [[tanh]]
   * Random number generation functions
-     * [lcg_value](intrinsic-lcg_value)
-     * [rand](intrinsic-rand)
-     * [mt_rand](intrinsic-mt_rand)
+     * [[lcg_value]]
+     * [[rand]]
+     * [[mt_rand]]
   * String functions
-     * [pack_be](intrinsic-pack_be)
-     * [pack_le](intrinsic-pack_le)
-     * [strlen](intrinsic-strlen)
-     * [strpos](intrinsic-strpos)
-     * [strrpos](intrinsic-strrpos)
-     * [substr](intrinsic-substr)
-     * [unpack_be](intrinsic-unpack_be)
-     * [unpack_le](intrinsic-unpack_le)
-     * [utf8_decode](intrinsic-utf8_decode)
-     * [utf8_encode](intrinsic-utf8_encode)
+     * [[pack_be]]
+     * [[pack_le]]
+     * [[strlen]]
+     * [[strpos]]
+     * [[strrpos]]
+     * [[substr]]
+     * [[unpack_be]]
+     * [[unpack_le]]
+     * [[utf8_decode]]
+     * [[utf8_encode]]
