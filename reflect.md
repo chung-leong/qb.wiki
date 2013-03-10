@@ -1,6 +1,6 @@
 reflect - Calculate reflection vector
 
-`float[] reflect(float[] $I, float[] $N)
+`float[] reflect(float[] $I, float[] $N)`
 
 For the incident vector I and surface orientation N, returns the reflection direction:
 ```
