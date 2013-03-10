@@ -25,6 +25,7 @@
      * [array_slice](intrinsic-array_slice)
      * [array_splice](intrinsic-array_splice)
      * [array_sum](intrinsic-array_sum)
+     * [count](intrinsic-count)
      * [equal](intrinsic-equal)
      * [greater_than](intrinsic-greater_than)
      * [greater_than_equal](intrinsic-greater_than_equal)
@@ -33,8 +34,9 @@
      * [less_than_equal](intrinsic-less_than_equal)
      * [not](intrinsic-not)
      * [not_equal](intrinsic-not_equal)
-     * [sort](intrinsic-sort)
      * [rsort](intrinsic-rsort)
+     * [sort](intrinsic-sort)
+     * [sizeof](intrinsic-sizeof)
   * General mathematic function
      * [abs](intrinsic-abs)
      * [ceil](intrinsic-ceil)
@@ -80,6 +82,9 @@
      * [reflect](intrinsic-reflect)
      * [refract](intrinsic-refract)
      * [vm_mult](intrinsic-vm_mult)
+  * Miscellaneous functions 
+     * [define](intrinsic-define)
+     * [defined](intrinsic-defined)
   * Trigonometric functions
      * [acos](intrinsic-acos)
      * [acosh](intrinsic-acosh)
@@ -100,9 +105,13 @@
      * [rand](intrinsic-rand)
      * [mt_rand](intrinsic-mt_rand)
   * String functions
+     * [pack_be](intrinsic-pack_be)
+     * [pack_le](intrinsic-pack_le)
      * [strlen](intrinsic-strlen)
      * [strpos](intrinsic-strpos)
      * [strrpos](intrinsic-strrpos)
      * [substr](intrinsic-substr)
+     * [unpack_be](intrinsic-unpack_be)
+     * [unpack_le](intrinsic-unpack_le)
      * [utf8_decode](intrinsic-utf8_decode)
      * [utf8_encode](intrinsic-utf8_encode)
