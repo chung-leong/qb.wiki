@@ -5,7 +5,7 @@
 * [[Configuration]]
 * [[Pixel Bender]]
 * [[Compilation]]
-* [[Differences between PHP and PHP+QB]]
+* [[Differences between PHP and PHP&#43;QB]]
 * [[Types]]
   * [[Type declaration syntax]]
   * [[Type promotion]]
