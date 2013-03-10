@@ -1,0 +1,1 @@
+strlen - Alias of [[count]]()
