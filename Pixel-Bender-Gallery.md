@@ -97,3 +97,40 @@
 **Creator:** [omino](http://omino.com/pixelblog/2008/10/22/pixel-bender-a-dicing-sphere/)
 ***
 
+![Hex Cells](images/hex-cells.correct.png)
+
+**Name:** Hex Cells
+
+**Description:** Hexagonal Tiling
+
+**Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2008/06/12/pixel-bender-hexcells/)
+***
+
+![jitter](images/jitter.correct.png)
+
+**Name:** Jitter
+
+**Description:** performs some ‘broken glass’ effect with small amounts and a ‘flubby-evil-twin-face’ effect with big amounts
+
+**Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
+***
+
+![Slices](images/slices.correct.png)
+
+**Name:** Slices
+
+**Description:** Slices
+
+**Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
+***
+
+![Wave](images/wave.correct.png)
+
+**Name:** Wave
+
+**Description:** the good old ripples…still so kitsch
+
+**Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
+***
+
+
