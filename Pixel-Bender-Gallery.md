@@ -124,6 +124,24 @@
 **Creator:** [Shogo Kimura](https://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=2277526)
 ***
 
+![Outline](images/outline2.correct.png)
+
+**Name:** Outline
+
+**Description:** Outline
+
+**Creator:** [Alan Ross](http://lab.adjazent.com/2009/01/09/more-pixel-bender/)
+***
+
+![Pencil](images/pencil.correct.png)
+
+**Name:** Pencil
+
+**Description:** This shader resembles something like a pencil/charcoal drawing.
+
+**Creator:** [Alan Ross](http://lab.adjazent.com/2009/01/09/more-pixel-bender/)
+***
+
 ![Radial Caleidoscope](images/radial-caleidoscope.correct.png)
 
 **Name:** Radial Caleidoscope
