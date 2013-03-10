@@ -15,7 +15,7 @@ defined() is always evaluated at compile-time. It can be used to exclude code se
  */
 function test($a) {
 	$b = $a * $a;
-	if(defined(DEBUG)) {
+	if(defined("DEBUG")) {
 		echo "Returning $b\n";
 	}
 	return $b;
