@@ -12,6 +12,6 @@ One key QB features is the importation of [Adobe Pixel Bender](http://www.adobe.
 
 ![QB logo transformation](images/qb-logo-transform.png)
 
-Additional examples can be seen at the [[Pixel Bender gallery]].
+Additional examples can be seen at the [[Pixel Bender Gallery]].
 
 Other usage scenarios include Unicode character processing, hash functions, and binary file parsing. QB can potentially be useful in any situation where you need to perform low-level operations on binary data.
