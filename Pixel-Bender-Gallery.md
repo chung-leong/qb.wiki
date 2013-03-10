@@ -115,6 +115,24 @@
 **Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
 ***
 
+![Random Pixelation](images/random-pixelation.correct.png)
+
+**Name:** Random Pixelation
+
+**Description:** Random size pixelation
+
+**Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2008/06/12/pixel-bender-hexcells/)
+***
+
+![Ripple Blocks](images/ripple-blocks.correct.png)
+
+**Name:** Ripple Blocks
+
+**Description:** Box-shaped ripple effect
+
+**Creator:** [Allen Chou](http://192.150.16.67/cfusion/exchange/index.cfm?event=extensionDetail&loc=en_us&extid=1547020)
+***
+
 ![Slices](images/slices.correct.png)
 
 **Name:** Slices
@@ -124,7 +142,7 @@
 **Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
 ***
 
-![Warp](images/wave.correct.png)
+![Warp](images/warp.correct.png)
 
 **Name:** Warp
 
@@ -150,4 +168,3 @@
 
 **Creator:** [Daniel Allegretti](http://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=1769022)
 ***
-
