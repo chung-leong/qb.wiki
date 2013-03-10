@@ -1,6 +1,6 @@
 # QB Manual
 
-* [Introduction](intro)
+* [Introduction](Introduction)
 * [Installation](install-intro)
 * [Configuration](config)
 * [Pixel Bender](pixel-bender-intro)
