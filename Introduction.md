@@ -8,7 +8,7 @@ QB performs code translation on a per-function basis. It does not affect in anyw
 
 QB is designed first and foremost for image processing. To this end, the QB virtual machine is endowed with the ability to quickly perform operations such as bi-linear sampling and matrix multiplication. QB works with PHP's GD library. When a GD image resource is passed to a QB function, it is converted to a multidimensional array of floating point numbers, which you can then freely manipulate.
 
-One key QB features is the importation of [Adobe Pixel Bender](http://www.adobe.com/devnet/pixelbender.html) kernels. This provides you with a large range of preexisting image filters. The following shows how a simple graphic (the QB logo) is given a metallic appearance with the help of [Pixel Bender](http://pixelero.wordpress.com/2011/05/12/pixel-bender-metallic/):
+One key QB feature is its ability to import [Adobe Pixel Bender](http://www.adobe.com/devnet/pixelbender.html) kernels. This provides you with a large range of preexisting image filters. The following shows how a simple graphic (the QB logo) is given a metallic appearance with the help of [Pixel Bender](http://pixelero.wordpress.com/2011/05/12/pixel-bender-metallic/):
 
 ![QB logo transformation](images/qb-logo-transform.png)
 
