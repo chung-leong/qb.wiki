@@ -124,6 +124,15 @@
 **Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
 ***
 
+![Warp](images/wave.correct.png)
+
+**Name:** Warp
+
+**Description:** warps image vice versa and back
+
+**Creator:** [Frank Reitberger](http://192.150.16.67/cfusion/exchange/index.cfm?event=extensionDetail&loc=en_us&extid=1738028)
+***
+
 ![Wave](images/wave.correct.png)
 
 **Name:** Wave
@@ -133,4 +142,12 @@
 **Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
 ***
 
+![Zoom Focus Blur](images/zoom-blur-focus.correct.png)
+
+**Name:** Zoom Focus Blur
+
+**Description:** Ajustable zoom blur, you can control focal size, edge hardness and light. Based on ZoomBlur by Ryan Phelan.
+
+**Creator:** [Daniel Allegretti](http://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=1769022)
+***
 
