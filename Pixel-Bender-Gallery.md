@@ -16,7 +16,7 @@
 **Creator:** [Frank Reitberger](http://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=1773525)
 ***
 
-![Cassini](images/chihuly.correct.png)
+![Chihuly](images/chihuly.correct.png)
 
 **Name:** Chihuly
 
@@ -25,7 +25,7 @@
 **Creator:** [Justin Everett-Church](https://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=1815522)
 ***
 
-![Circle pattern](images/circle-pattern.correct.png)
+![Circle Pattern](images/circle-pattern.correct.png)
 
 **Name:** Circle Pattern
 
@@ -34,12 +34,39 @@
 **Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/05/02/pixel-bender-circle-pattern/)
 ***
 
-![Circle pixels](images/circle-pixels.correct.png)
+![Circle Pixels](images/circle-pixels.correct.png)
 
 **Name:** Circle Pixels
 
 **Description:** Circle pixels
 
 **Creator:** [Neuro Productions](http://www.neuroproductions.be/pixel-bender/round-pixel-bender-flash-filter/)
+***
+
+![Circular Disks](images/circular-disks.correct.png)
+
+**Name:** Circular Disks
+
+**Description:** Disk tiling
+
+**Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/05/30/pixel-bender-circular-disk-pattern/)
+***
+
+![Complex Inverse](images/complex-inverse.correct.png)
+
+**Name:** Complex Inverse
+
+**Description:** Complex mapping z = d/[(z-a)(z-b)(z-c)]
+
+**Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/05/06/pixel-bender-complex-circle-pattern/)
+***
+
+![Complex Rational](images/complex-rational.correct.png)
+
+**Name:** Complex Rational
+
+**Description:** Complex mapping f(z)= (az2+b)/(cz2+d)
+
+**Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/05/06/pixel-bender-complex-circle-pattern/)
 ***
 
