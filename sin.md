@@ -2,10 +2,10 @@ sin - Sine
 
 `float sin ( float $arg )`
 
-Returns the sine of **_arg_**. The **_arg_** parameter is in radians.
+Returns the sine of ***arg***. The ***arg*** parameter is in radians.
 
 ###Parameters:
-> **_arg_** - The argument to process in radians. It can be a scalar or an array.
+> ***arg*** - The argument to process in radians. It can be a scalar or an array.
 
 ###Return Value:
-The sine of **_arg_**. If **_arg_** is an array, the return value will also be an array.
+The sine of ***arg***. If ***arg*** is an array, the return value will also be an array.
