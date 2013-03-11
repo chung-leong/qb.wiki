@@ -1,7 +1,14 @@
 count - Returns the number of elements in an array. 
 
-`uint32 count($array [, int32 $mode = COUNT_NORMAL])`
+`uint32 count( mixed $var [, int32 $mode = COUNT_NORMAL] )`
 
-If the optional $mode is set to COUNT_RECURSIVE or true, the function returns the total number of elements contained in a multidimensional array.
+###Parameters:
+> ***var*** - The array.
 
-No action actually occurs when you call this function. count() merely returns the variable holding the array’s size. 
+> ***mode*** - If the optional ***mode*** is set to COUNT_RECURSIVE or true, count() returns the total number of primitives _(i.e. integers or float point numbers)_ contained in a multidimensional array.
+
+###Return Value:
+Returns the number of elements in ***var***. If ***var*** is a multidimensional array and ***mode*** == COUNT_NORMAL, the return value is the number of subarrays. If ***mode*** == COUNT_RECURSIVE, it is the total numbers of primitives.
+
+###Notes:
+No action actually occurs when you call this function. count() merely returns variables holding an array’s dimensions. 
