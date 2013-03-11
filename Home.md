@@ -97,7 +97,6 @@
      * [[cosh]]
      * [[sin]]
      * [[sinh]]
-     * [[sin]]
      * [[tan]]
      * [[tanh]]
   * Random number generation functions
