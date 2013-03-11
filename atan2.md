@@ -12,4 +12,4 @@ The function returns the result in radians, which is between -PI and PI (inclusi
 > ***y*** - The nominator. It can be a scalar or an array.
 
 ###Return Value:
-The arc tangent of ***x***/***y*** in radians. If ***x*** or ***y*** is an array, the return value will also be an array, the size of which matches the larger of ***x*** and ***y***.
+The arc tangent of ***y*** / ***x*** in radians. If ***x*** or ***y*** is an array, the return value will also be an array, the size of which matches the larger of ***x*** and ***y***.
