@@ -1,6 +1,6 @@
 tan - Tangent
 
-`float atan ( float $arg )`
+`float tan ( float $arg )`
 
 Returns the tangent of **_arg_**. The **_arg_** parameter is in radians.
 
