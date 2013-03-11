@@ -2,7 +2,7 @@ sinh - Hyperbolic sine
 
 `float sinh( float $x )`
 
-sinh() returns the hyperbolic sine of arg, defined as `(exp(arg) - exp(-arg))/2`.
+sinh() returns the hyperbolic sine of ***x***, defined as `(exp(x) - exp(-x))/2`.
 
 ###Parameters:
 > ***x*** - The number to process. It can be a scalar or an array.
