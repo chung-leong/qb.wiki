@@ -5,7 +5,7 @@ floor - Rounds fractions down
 floor() returns the largest integral value that is not greater than ***x***.
 
 ###Parameters:
-> ***x*** - The number to process. It can be a scalar or an array.
+> ***x*** - The number to round. It can be a scalar or an array.
 
 ###Return Value:
 The largest integral value not greater than ***x***. If ***x*** is an array, the return value will also be an array.
