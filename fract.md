@@ -2,7 +2,7 @@ fract - Returns the fractional portion of a number
 
 `float fract( float $x )`
 
-fract() returns ***x*** – floor\(***x***).
+fract() returns ***x*** – floor( ***x*** ).
 
 ###Parameters:
 > ***x*** - The number to process. It can be a scalar or an array.
