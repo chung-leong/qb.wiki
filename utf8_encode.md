@@ -1,4 +1,4 @@
-utf8_decode - Encode Unicode code points with UTF-8
+utf8_encode - Encode Unicode code points using UTF-8
 
 `string utf8_encode( uint16[] $data )`
 
