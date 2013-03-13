@@ -1,0 +1,16 @@
+utf8_decode - Encode Unicode code points with UTF-8
+
+`string utf8_encode( uint16[] $data )`
+
+`string utf8_encode( uint32[] $data )`
+
+utf8_encode() encodes an array of Unicode code-points to a UTF-8 string.
+
+###Parameters:
+> ***data*** - The text to decode. 
+
+###Return Value:
+A UTF-8 string with the characters contained in ***data***.
+
+###Notes:
+![Warning](images/warning.png) The action performed by utf8_encode() in PHP+QB is entirely different from what it does in regular PHP.

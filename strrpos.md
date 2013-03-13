@@ -1,0 +1,1 @@
+strrpos - Alias of [[array_rpos]]()
