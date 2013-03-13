@@ -2,7 +2,7 @@ rsqrt - Square root reciprocal
 
 `float rsqrt( float $x )`
 
-rsqrt() computes the reciprocal of the square root of $x.
+rsqrt() computes the reciprocal of the square root of ***x***.
 
 ###PARAMETERS
 > ***x*** - The number to process. It can be a scalar or an array.
