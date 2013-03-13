@@ -10,7 +10,9 @@ Arrays are simply blocks of memory in PHP+QB. There are no associative arrays. I
 
 Multiplication of two arrays is possible in PHP+QB, as is division, modulo, and subtraction. 
 
-In PHP+QB, division of one integer by another integer produces an integer. The expression 7 / 8 gives 0, for instance. In PHP, the same operation yields 0.875.
+In PHP+QB, division of one integer by another integer produces an integer. The expression 7 / 8 gives 0, for instance. In PHP, the same operation yields 0.875. 
+
+In PHP+QB, division by zero triggers an error only if the operands are integers. For floating point numbers, the result is either -INF or INF.
 
 The % operator can be used on floating point numbers in PHP+QB. In PHP, you would need to call fmod().
 
