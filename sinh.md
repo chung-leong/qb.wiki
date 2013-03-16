@@ -1,6 +1,6 @@
 sinh - Hyperbolic sine
 
-`float sinh( float $x )`
+`float sinh ( float $x )`
 
 sinh() returns the hyperbolic sine of ***x***, defined as `(exp(x) - exp(-x))/2`.
 

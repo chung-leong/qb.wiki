@@ -1,6 +1,6 @@
 asin - Arc sine
 
-`float asin ( float $arg )`
+`float asin ( float $x )`
 
 Returns the arc sine of ***x*** in radians. asin() is the complementary function of [[sin]]\(), which means that a==sin(asin(a)) for every value of a that is within asin()'s range.
 

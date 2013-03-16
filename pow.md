@@ -11,5 +11,3 @@ pow() returns ***x*** raised to the power of ***exp***.
 
 ###Return Value:
 ***x*** raised to the power of ***exp***. If ***x*** or ***exp*** is an array, the return value will also be an array, the size of which match the larger of ***x*** and ***exp***.
-
-###Notes:

@@ -1,11 +1,11 @@
 tan - Tangent
 
-`float tan ( float $arg )`
+`float tan ( float $x )`
 
-Returns the tangent of ***arg***. The ***arg*** parameter is in radians.
+tan() returns the tangent of ***x***. The ***x*** parameter is in radians.
 
 ###Parameters:
-> ***arg*** - The argument to process in radians. It can be a scalar or an array.
+> ***x*** - The argument to process in radians. It can be a scalar or an array.
 
 ###Return Value:
-The tangent of ***arg***. If ***arg*** is an array, the return value will also be an array.
+The tangent of ***x***. If ***x*** is an array, the return value will also be an array.

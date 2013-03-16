@@ -1,6 +1,6 @@
 tanh - Hyperbolic tangent
 
-`float tanh( float $x )`
+`float tanh ( float $x )`
 
 tanh() returns the hyperbolic tangent of ***x***, defined as `sinh(x)/cosh(x)`.
 

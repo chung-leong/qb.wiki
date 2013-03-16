@@ -1,6 +1,6 @@
 cosh - Hyperbolic cosine
 
-`float cosh( float $x )`
+`float cosh ( float $x )`
 
 cosh() returns the hyperbolic cosine of ***x***, defined as `(exp(x) + exp(-x))/2`.
 
