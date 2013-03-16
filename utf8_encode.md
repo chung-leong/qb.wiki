@@ -1,4 +1,4 @@
-utf8_decode - Encode Unicode code points with UTF-8
+utf8_encode - Encode Unicode code points using UTF-8
 
 `string utf8_encode( uint16[] $data )`
 
@@ -7,7 +7,7 @@ utf8_decode - Encode Unicode code points with UTF-8
 utf8_encode() encodes an array of Unicode code-points to a UTF-8 string.
 
 ###Parameters:
-> ***data*** - The text to decode. 
+> ***data*** - The text to encode. 
 
 ###Return Value:
 A UTF-8 string with the characters contained in ***data***.
