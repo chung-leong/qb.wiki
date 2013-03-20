@@ -53,7 +53,7 @@ The following lists the tags used by QB:
 
 > **@property** _type_ _$var_ _[description]_
 >
->Declares the type of an object property. This tag is used in the Doc Comment of a class to declare properties accessible only through its __get()/__set() magic methods. For properties actually represented by a class variable, declare the variable’s type in its Doc Comment >using the @var tag instead.
+>Declares the type of an object property. This tag is used in the Doc Comment of a class to declare properties accessible only through its \_\_get()/\_\_set() magic methods. For properties actually represented by a class variable, declare the variable’s type in its Doc Comment >using the @var tag instead.
 
 ***
 
