@@ -19,7 +19,7 @@ PHP+QB uses an extension of the PHPDoc syntax. Several tags were added to satisf
 
 The following lists the tags used by QB:
 
-> **@engine** (***qb***|***qb-native***|***qb-bytecode***)
+> **@engine** \(***qb***|***qb-native***|***qb-bytecode***)
 > The presence of the @engine tag designates a function for processing through the QB engine. The tag should be followed by a single parameter. This parameter determines whether QB will compile the function into native code or use bytecode interpretation. If ***qb-native*** is specified, QB will try to compile the function into native code, falling back to bytecode interpretation should it fails. If the neutral ***qb*** is given, then native compilation only occurs when the configuration option ***qb.compile_to_native*** is set to true. If ***qb-bytecode*** is specified, then compilation to native code never occurs for the function.
 >
 >In a typical usage scenario, you would only use **@engine qb**.
@@ -39,11 +39,11 @@ The following lists the tags used by QB:
 > **@static** ***type*** ***$var*** _[description]_
 >
 >Declares the type of a static variable.
-  
+#  
 > **@property** ***type*** ***$var*** _[description]_
 >
 >Declares the type of an object property. This tag is used in the Doc Comment of a class to declare properties accessible only through its __get()/__set() magic methods. For properties actually represented by a class variable, declare the variable’s type in its Doc Comment >using the @var tag instead.
-  
+#  
 > **@return** ***type***
 >
 >Declares the return type of a function. If omitted, the function is assumed to return void.
