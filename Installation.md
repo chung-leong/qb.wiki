@@ -32,11 +32,11 @@ On OSX, phpize should be available by default (starting from Leopard).
 
 Download the QB source tarball and uncompress it. In a console, cd to the directory containing the QB source code. Enter the command `phpize`. You should get a response resembling the following:
 
->PHP Api Version:         20090626
->
->Zend Module Api No:      20090626
->
->Zend Extension Api No:   220090626
+```
+PHP Api Version:         20090626
+Zend Module Api No:      20090626
+Zend Extension Api No:   220090626
+```
 
 Enter `./configure --help`. This lists the compilation options available for QB. There are two: `--with-sse` and `–with-avx`. They determine whether the compiler will generate code that makes use of SIMD instructions on x86 processors. Enabling SIMD yields a small performance boost. Most modern CPUs supports SSE 3. Starting from Core 2, Intel CPUs support SSE 4. Availability of SSE might be impacted by virtualization (VirtualBox does not currently support SSE 4, for instance). If you are unsure, go with `--with-sse=2` or compile without SSE.
 
