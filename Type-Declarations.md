@@ -24,37 +24,46 @@ The following lists the tags used by QB:
 >
 >In a typical usage scenario, you would only use **@engine qb**.
 
-> **@param** _type_ $_var_  [_description_]
+
+> **@param** ***type*** ***$var***  _[description]_
 >
 >Declares the type of a function parameter. 
 
-> **@local** _type_ $_var_  [_description_]
+
+> **@local** ***type*** ***$var***  _[description]_
 >
 >Declares the type of a local variable.
 
-> **@global** _type_ $_var_ [_description_]
+
+> **@global** ***type*** ***$var*** _[description]_
 >
 >Declares the type of a global variable.
 
-> **@static** _type_ $_var_ [_description_]
+
+> **@static** ***type*** ***$var*** _[description]_
 >
 >Declares the type of a static variable.
 
-> **@property** _type_ $_var_ [_description_]
+
+> **@property** ***type*** ***$var*** _[description]_
 >
 >Declares the type of an object property. This tag is used in the Doc Comment of a class to declare properties accessible only through its __get()/__set() magic methods. For properties actually represented by a class variable, declare the variable’s type in its Doc Comment >using the @var tag instead.
 
-> **@return** _type_
+
+> **@return** ***type***
 >
 >Declares the return type of a function. If omitted, the function is assumed to return void.
+
 
 > **@import** _path_
 >
 >The **@import** tag directs QB to import external code. Currently, Flash Pixel Bender kernel (.pbj file) is the only supported file type.
 
-> **@var** _type_
+
+> **@var** ***type***
 >
 >Declares the type of a class variable. 
+
 
 ## Declaring Multiple Variables
 
