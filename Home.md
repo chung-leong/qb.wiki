@@ -4,7 +4,7 @@
 * [[Differences between PHP and PHP&#43;QB]]
 * [[Installation]]
 * [[Configuration directives]]
-* [[Compiling functions]]
+* [[Compiling functions for QB]]
 * [[Importing Pixel Bender kernels]]
 * [[Types]]
   * [[Type declarations]]
