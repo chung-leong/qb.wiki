@@ -23,6 +23,8 @@
 **Description:** Cassini pattern
 
 **Creator:** [Frank Reitberger](http://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=1773525)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=cassini.pbj)
 ***
 
 ![Chihuly](images/chihuly.correct.png)
@@ -32,6 +34,8 @@
 **Description:** Chihuly themed transition
 
 **Creator:** [Justin Everett-Church](https://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=1815522)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=chihuly.pbj)
 ***
 
 ![Circle Pattern](images/circle-pattern.correct.png)
@@ -41,6 +45,8 @@
 **Description:** Circle pattern
 
 **Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/05/02/pixel-bender-circle-pattern/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=circle-pattern.pbj)
 ***
 
 ![Circle Pixels](images/circle-pixels.correct.png)
@@ -50,6 +56,8 @@
 **Description:** Circle pixels
 
 **Creator:** [Neuro Productions](http://www.neuroproductions.be/pixel-bender/round-pixel-bender-flash-filter/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=circle-pixels.pbj)
 ***
 
 ![Circular Disks](images/circular-disks.correct.png)
@@ -59,6 +67,8 @@
 **Description:** Disk tiling
 
 **Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/05/30/pixel-bender-circular-disk-pattern/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=circular-disks.pbj)
 ***
 
 ![Complex Inverse](images/complex-inverse.correct.png)
@@ -68,6 +78,8 @@
 **Description:** Complex mapping z = d/[(z-a)(z-b)(z-c)]
 
 **Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/05/06/pixel-bender-complex-circle-pattern/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=complex-inverse.pbj)
 ***
 
 ![Complex Rational](images/complex-rational.correct.png)
@@ -77,6 +89,8 @@
 **Description:** Complex mapping f(z)= (az2+b)/(cz2+d)
 
 **Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/05/06/pixel-bender-complex-circle-pattern/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=complex-rational.pbj)
 ***
 
 ![Cross Stitch](images/cross-stitch.correct.png)
@@ -86,6 +100,8 @@
 **Description:** Applies a cross stitch style effect to the source image.
 
 **Creator:** [ferrisb312](http://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=1775023)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=cross-stitch.pbj)
 ***
 
 ![Crystallize](images/crystallize.correct.png)
@@ -95,6 +111,8 @@
 **Description:** Crystallize filter
 
 **Creator:** [Petri Leskinen](http://www.flickr.com/photos/pixelero/2191647475/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=crystallize.pbj)
 ***
 
 ![Cubes03](images/cubes-03.correct.png)
@@ -113,6 +131,8 @@
 **Description:** Hexagonal Tiling
 
 **Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2008/06/12/pixel-bender-hexcells/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=hex-cells.pbj)
 ***
 
 ![jitter](images/jitter.correct.png)
@@ -122,6 +142,8 @@
 **Description:** performs some ‘broken glass’ effect with small amounts and a ‘flubby-evil-twin-face’ effect with big amounts
 
 **Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=jitter.pbj)
 ***
 
 ![Outline](images/outline.correct.png)
@@ -131,6 +153,8 @@
 **Description:** This filter abstract outline like pencils.
 
 **Creator:** [Shogo Kimura](https://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=2277526)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=outline.pbj)
 ***
 
 ![Outline](images/outline2.correct.png)
@@ -140,6 +164,8 @@
 **Description:** Outline
 
 **Creator:** [Alan Ross](http://lab.adjazent.com/2009/01/09/more-pixel-bender/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=outline2.pbj)
 ***
 
 ![Pencil](images/pencil.correct.png)
@@ -149,6 +175,8 @@
 **Description:** This shader resembles something like a pencil/charcoal drawing.
 
 **Creator:** [Alan Ross](http://lab.adjazent.com/2009/01/09/more-pixel-bender/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=pencil.pbj)
 ***
 
 ![Posterize](images/posterize.correct.png)
@@ -158,6 +186,8 @@
 **Description:** Creates a poster-effect by mapping an image to a palette of 2 to 8 specified colors
 
 **Creator:** [Petri Leskinen](http://192.150.16.67/cfusion/exchange/index.cfm?event=extensionDetail&loc=en_us&extid=1760025)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=posterize.pbj)
 ***
 
 ![Radial Caleidoscope](images/radial-caleidoscope.correct.png)
@@ -167,6 +197,8 @@
 **Description:** Caleidoscope-effect for radial reflection
 
 **Creator:** [Petri Leskinen](http://192.150.16.67/cfusion/exchange/index.cfm?event=extensionDetail&loc=en_us&extid=1703523)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=radial-caleidoscope.pbj)
 ***
 
 ![Random Pixelation](images/random-pixelation.correct.png)
@@ -176,6 +208,8 @@
 **Description:** Random size pixelation
 
 **Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2008/06/12/pixel-bender-hexcells/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=random-pixelation.pbj)
 ***
 
 ![Ripple Blocks](images/ripple-blocks.correct.png)
@@ -185,6 +219,8 @@
 **Description:** Box-shaped ripple effect
 
 **Creator:** [Allen Chou](http://192.150.16.67/cfusion/exchange/index.cfm?event=extensionDetail&loc=en_us&extid=1547020)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=ripple-blocks.pbj)
 ***
 
 ![Slices](images/slices.correct.png)
@@ -194,6 +230,8 @@
 **Description:** Slices
 
 **Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=slices.pbj)
 ***
 
 ![Warp](images/warp.correct.png)
@@ -203,6 +241,8 @@
 **Description:** warps image vice versa and back
 
 **Creator:** [Frank Reitberger](http://192.150.16.67/cfusion/exchange/index.cfm?event=extensionDetail&loc=en_us&extid=1738028)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=warp.pbj)
 ***
 
 ![Wave](images/wave.correct.png)
@@ -212,6 +252,8 @@
 **Description:** the good old ripples…still so kitsch
 
 **Creator:** [nicoptere](http://en.nicoptere.net/?p=292)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=wave.pbj)
 ***
 
 ![Zoom Focus Blur](images/zoom-blur-focus.correct.png)
@@ -221,4 +263,6 @@
 **Description:** Ajustable zoom blur, you can control focal size, edge hardness and light. Based on ZoomBlur by Ryan Phelan.
 
 **Creator:** [Daniel Allegretti](http://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=1769022)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=zoom-blur-focus.pbj)
 ***
