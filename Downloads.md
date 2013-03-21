@@ -3,6 +3,8 @@
 * [QB 1.1 source code](https://php-qb.googlecode.com/files/qb-1.1-source-code.tar.bz) - 1.8 MB
 * [QB 1.1 source code and test scripts](https://php-qb.googlecode.com/files/qb-1.1-source-code-full.tar.bz) - 16.3 MB
 
+The larger package includes all Pixel Bender kernels that appears in the [[Pixel Bender Gallery]] alongside test images. 
+
 ## Linux
 
 ### CentOS
