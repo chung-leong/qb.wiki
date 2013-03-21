@@ -1,11 +1,11 @@
 # QB Manual
 
 * [[Introduction]]
+* [[Differences between PHP and PHP&#43;QB]]
 * [[Installation]]
 * [[Configuration directives]]
-* [[Pixel Bender]]
-* [[Compilation]]
-* [[Differences between PHP and PHP&#43;QB]]
+* [[Compiling functions]]
+* [[Importing Pixel Bender kernels]]
 * [[Types]]
   * [[Type declarations]]
   * [[Type promotion]]
