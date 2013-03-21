@@ -28,8 +28,8 @@ The presence of the @engine tag designates a function for processing through the
 In a typical usage scenario, you would only use **@engine qb**.
 ***
 ### @param _type_ _$var_  _[description]_
->
->Declares the type of a function parameter. 
+
+Declares the type of a function parameter. 
 ***
 ### @local _type_ _$var_  _[description]_
 
