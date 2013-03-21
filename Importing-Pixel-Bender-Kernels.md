@@ -17,7 +17,7 @@ qb_compile();
 
 ?>
 ```
-
+In the example above, the instructions contained in sepia.pbj are imported into the function sepia_filter(). Afterward, this function can be used elsewhere to apply the sepia effect on an image:
 ```php
 <?php
 
@@ -31,3 +31,4 @@ imagejpeg($output);
 
 ?>
 ```
+
