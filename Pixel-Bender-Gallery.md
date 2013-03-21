@@ -5,6 +5,8 @@
 **Description:** Filter to mimic the TEXTp effect from YouTube's 2010 April Fools joke
 
 **Creator:** [Richard Zurad](http://www.greyboxware.com)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=asciimii.pbj&texture=fontmap.png)
 ***
 
 ![Bezier Aligner](images/bezier-aligner.correct.png)
@@ -13,7 +15,7 @@
 
 **Description:** Draws an Image along a Bezier Curve
 
-**Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/07/05/pixel-bender-splinealignedimage-the-implicit-approach/)
+**Creator:** [Petri Leskinen](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=bezier-aligner.pbj&texture=telephone_cord.png)
 ***
 
 ![Cassini](images/cassini.correct.png)
