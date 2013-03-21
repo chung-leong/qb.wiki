@@ -15,7 +15,13 @@
 
 ### Mageia
 
+* [PHP 5.4 on Mageia 3 (64-bit)](https://php-qb.googlecode.com/files/qb-1.1-php-5.4-mageia-3-64bit-sse2.tar.bz)
+* [PHP 5.3 on Mageia 2 (32-bit)](https://php-qb.googlecode.com/files/qb-1.1-php-5.3-mageia-2-32bit-sse2.tar.bz)
+* [PHP 5.3 on Mageia 2 (64-bit)](https://php-qb.googlecode.com/files/qb-1.1-php-5.3-mageia-2-64bit-sse2.tar.bz)
+
 ### Ubuntu
+
+* [PHP 5.3 on Ubuntu Server 12.04 (64-bit)](https://php-qb.googlecode.com/files/qb-1.1-php-5.3-ubuntu-server-12.04-64bit-sse2.tar.bz)
 
 ## Mac OSX
 
