@@ -9,6 +9,10 @@
 
 ### Debian
 
+* [PHP 5.3 on Debian Squeeze (32-bit)](https://php-qb.googlecode.com/files/qb-1.1-php-5.3-debian-squeeze-32bit-sse2.tar.bz)
+* [PHP 5.3 on Debian Lenny (32-bit)](https://php-qb.googlecode.com/files/qb-1.1-php-5.2-debian-lenny-32bit-sse2.tar.bz)
+* [PHP 5.3 on Debian Etch (32-bit)](https://php-qb.googlecode.com/files/qb-1.1-php-5.2-debian-etch-32bit-sse2.tar.bz)
+
 ### Mageia
 
 ### Ubuntu
