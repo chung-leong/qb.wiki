@@ -5,9 +5,9 @@ cpow - Complex exponential expression
 pow() returns ***z*** raised to the power of ***exp***.
 
 ###Parameters:
-> ***z*** - The base to use. It can be one two-dimensional array or an array of two-dimensional arrays. ***z[0]*** should contain the real part and ***z[1]*** should contain the imaginary part.
+> ***z*** - The base to use. It can be one two-element array or an array of two-element arrays. ***z[0]*** should contain the real part and ***z[1]*** should contain the imaginary part.
 
-> ***exp*** - The exponent. It can be one two-dimensional array or an array of two-dimensional arrays. ***exp[0]*** should contain the real part and ***exp[1]*** should contain the imaginary part.
+> ***exp*** - The exponent. It can be one two-element array or an array of two-element arrays. ***exp[0]*** should contain the real part and ***exp[1]*** should contain the imaginary part.
 
 ###Return Value:
 ***z*** raised to the power of ***exp***. The size of the return value will match that of the larger of ***z*** and ***exp***.
