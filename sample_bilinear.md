@@ -4,7 +4,7 @@ sample_bilinear - Nearest-neighbor interpolation
 
 `float[3] sample_bilinear( image3 $image, float $x, float $y )`
 
-sample_nearest() samples an image at ( ***x***, ***y*** ), performing bilinear interpolation for coordinates that are off the grid.
+sample_bilinear() samples an image at ( ***x***, ***y*** ), performing bilinear interpolation for coordinates that are off the grid.
 
 ###Parameters:
 > ***image*** - The image to sample.
