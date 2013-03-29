@@ -32,3 +32,30 @@ imagejpeg($output);
 ?>
 ```
 
+You can use qb_extract() to obtain the function declaration for a given PBJ file:
+
+```php
+<?php
+
+echo qb_extract("pbj/sepia.pbj", QB_PBJ_DECLARATION);
+
+?>
+```
+
+The example code above will produce the following:
+
+```
+/**
+ * Sepia()	a variable sepia filter (Adobe Systems)
+ *
+ * @engine	qb
+ * @import	pbj/sepia.pbj
+ *
+ * @param	image	$dst
+ * @param	image	$src
+ * @param	float32	$intensity
+ *
+ * @return	void
+ */
+function Sepia(&$dst, $src, $intensity) {}
+```
