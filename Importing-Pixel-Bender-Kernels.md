@@ -1,4 +1,4 @@
-The **@import tag directs QB to import a Pixel Bender kernel into a function:
+The **@import** tag directs QB to import a Pixel Bender kernel into a function:
 
 ```php
 <?php
