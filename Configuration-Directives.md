@@ -59,7 +59,7 @@ Default: ***off***
 ***
 # Advanced Options
 
-The following directives are used by the developers of QB itself to debug and optimize it:
+The following directives are used by the developers of QB to debug and optimize it:
 
 ### qb.execution_log_path
 
