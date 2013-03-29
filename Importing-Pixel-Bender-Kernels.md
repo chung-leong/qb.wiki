@@ -44,7 +44,7 @@ echo qb_extract("pbj/sepia.pbj", QB_PBJ_DECLARATION);
 
 The example code above will produce the following:
 
-```
+```php
 /**
  * Sepia()	a variable sepia filter (Adobe Systems)
  *
