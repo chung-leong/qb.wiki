@@ -148,6 +148,17 @@
 [Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=socha.jpg&kernel=jitter.pbj)
 ***
 
+![Outline](images/metallic.correct.png)
+
+**Name:** Metallic
+
+**Description:** Metallic effect
+
+**Creator:** [Petri Leskinen](http://pixelero.wordpress.com/2011/05/12/pixel-bender-metallic/)
+
+[Live Demo](http://www.php-qb.net/demo/pixel-bender/PixelBender.html?image=ron-paul.png&kernel=metallic.pbj&texture=stripe.png)
+***
+
 ![Outline](images/outline.correct.png)
 
 **Name:** Outline
