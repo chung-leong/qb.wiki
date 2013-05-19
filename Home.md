@@ -90,14 +90,17 @@
   * Matrix functions
      * [[cross]]
      * [[distance]]
+     * [[det]]
      * [[dot]]
      * [[faceforward]]
+     * [[inverse]]
      * [[length]]
      * [[mm_mult]]
      * [[mv_mult]]
      * [[normalize]]
      * [[reflect]]
      * [[refract]]
+     * [[transpose]]
      * [[vm_mult]]
   * Miscellaneous functions 
      * [[define]]
