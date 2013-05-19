@@ -51,3 +51,6 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 * [PHP 5.5](https://php-qb.googlecode.com/files/qb-1.2-php-5.5-win32-32bit-sse2-nts-vc9.zip)
 * [PHP 5.4](https://php-qb.googlecode.com/files/qb-1.2-php-5.4-win32-32bit-sse2-nts-vc9.zip)
 * [PHP 5.3](https://php-qb.googlecode.com/files/qb-1.2-php-5.3-win32-32bit-sse2-nts-vc9.zip)
+
+***
+[Full listing at Google Code](https://code.google.com/p/php-qb/downloads/list)
