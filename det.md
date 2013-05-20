@@ -9,3 +9,6 @@ det() returns the determinant of matrix ***m***.
 
 ###Return Value:
 Determinant of ***m***. If ***m*** contains multiple matrices, the return value will be an array.
+
+###Notes:
+Currently, det() will only accept 2x2, 3x3, and 4x4 matrices.
