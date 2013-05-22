@@ -38,7 +38,7 @@ Zend Module Api No:      20090626
 Zend Extension Api No:   220090626
 ```
 
-Enter `./configure --help`. This lists the compilation options available for QB. There are two: `--with-sse` and `–with-avx`. They determine whether the compiler will generate code that makes use of SIMD instructions on x86 processors. Enabling SIMD yields a small performance boost. Most modern CPUs supports SSE 3. Starting from Core 2, Intel CPUs support SSE 4. Availability of SSE might be impacted by virtualization (VirtualBox does not currently support SSE 4, for instance). If you are unsure, go with `--with-sse=2` or compile without SSE.
+Enter `./configure --help`. This lists the compilation options available for QB. There are three: `--with-arch-native`, `--with-sse` and `–with-avx`. They determine whether the compiler will generate code that makes use of SIMD instructions on x86 processors. Enabling SIMD yields a small performance boost. Most modern CPUs supports SSE 3. Starting from Core 2, Intel CPUs support SSE 4. When `--with-arch-native` is specified, gcc will automatically choose the best settings for the running CPU. Specify the SSE level manually if you're compiling for a different computer or if you're using an older version of gcc.
 
 Make sure you have enough memory available. Compilation of the QB virtual machine requires at least 3 gigabits of memory. If you’re compiling in a memory-constraint environment, [increase the amount of swap space available](http://www.linux.com/learn/tutorials/442430-increase-your-available-swap-space-with-a-swap-file). 
 
@@ -48,3 +48,4 @@ Run `make install` to copy the compiled shared library to the expected location.
 
 Open php.ini in a text editor. Add the line `extension=qb.so` in the "Dynamic extension" section. Be sure to edit the correct file: There could be more than one copy of php.ini on your system if the command-line version of PHP is installed alongside the web-server plug-in.
 
+On many Linux distro, you can activate the extension simply by copying `qb.ini` into `/etc/php.d` or `/etc/php`.
