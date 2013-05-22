@@ -29,8 +29,8 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 
 * [PHP 5.3 on Ubuntu Server 12.04 (32-bit)](https://php-qb.googlecode.com/files/qb-1.2-php-5.3-ubuntu-server-12.04-32bit-sse2.tar.bz2)
 * [PHP 5.3 on Ubuntu Server 12.04 (64-bit)](https://php-qb.googlecode.com/files/qb-1.2-php-5.3-ubuntu-server-12.04-64bit-sse2.tar.bz2)
-* [PHP 5.3 on Ubuntu Desktop 12.10 (32-bit)](https://php-qb.googlecode.com/files/qb-1.2-php-5.3-ubuntu-desktop-12.10-32bit-sse2.tar.bz2)
-* [PHP 5.3 on Ubuntu Desktop 12.10 (64-bit)](https://php-qb.googlecode.com/files/qb-1.2-php-5.3-ubuntu-desktop-12.10-64bit-sse2.tar.bz2)
+* [PHP 5.4 on Ubuntu Desktop 12.10 (32-bit)](https://php-qb.googlecode.com/files/qb-1.2-php-5.4-ubuntu-desktop-12.10-32bit-sse2.tar.bz2)
+* [PHP 5.4 on Ubuntu Desktop 12.10 (64-bit)](https://php-qb.googlecode.com/files/qb-1.2-php-5.4-ubuntu-desktop-12.10-64bit-sse2.tar.bz2)
 
 ## Mac OSX
 
