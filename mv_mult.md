@@ -7,7 +7,7 @@ mv_mult() multiplies the matrix ***m*** by the vector ***v***.
 ###Parameters:
 > ***m*** - The matrix. It can be a single two-dimensional array or an array of two-dimensional arrays.
 
-> ***v*** - The vector. It can be a single one-dimensional array or an array of one-dimensional array. The width of the vector should match the number of columns in ***m***.
+> ***v*** - The vector. It can be a single one-dimensional array or an array of one-dimensional arrays. The width of the vector should match the number of columns in ***m***.
 
 ###Return Value:
-Matrix product of ***m*** and ***v***. If either ***m*** contains multiple matrices or ***v*** contains multiple vectors, the return value will be an array of vector.
+Matrix product of ***m*** and ***v***. If either ***m*** contains multiple matrices or ***v*** contains multiple vectors, the return value will be an array of vectors.
