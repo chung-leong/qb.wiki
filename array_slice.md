@@ -1,6 +1,6 @@
 array_slice - Extract a slice of the array
 
-`array array_slice ( array $array, int32 offset \[, int32 length\] )`
+`array array_slice ( array $array, int32 offset [, int32 length] )`
 
 array_slice() returns the sequence of elements from ***array*** as specified by ***offset*** and ***length***.
 
