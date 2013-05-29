@@ -10,13 +10,16 @@ round() returns the rounded value of ***value*** to specified ***precision*** (n
 > ***precision*** - The optional number of decimal digits to round to.
 
 > ***mode*** - Use one of the following constants to specify the mode in which rounding occurs.
->>PHP_ROUND_HALF_UP	 Round val up to precision decimal places away from zero, when it is half way there. Making 1.5 into 2 and -1.5 into -2.
+>>**PHP_ROUND_HALF_UP** - Round val up to precision decimal places away from zero, when it is half way there. Making 1.5 into 2 and -1.5 into -2.
 
->>PHP_ROUND_HALF_DOWN	 Round val down to precision decimal places towards zero, when it is half way there. Making 1.5 into 1 and -1.5 into -1.
+>>**PHP_ROUND_HALF_DOWN** - Round val down to precision decimal places towards zero, when it is half way there. Making 1.5 into 1 and -1.5 into -1.
 
->>PHP_ROUND_HALF_EVEN	 Round val to precision decimal places towards the next even value.
+>>**PHP_ROUND_HALF_EVEN** - Round val to precision decimal places towards the next even value.
 
->>PHP_ROUND_HALF_ODD	 Round val to precision decimal places towards the next odd value.
+>>**PHP_ROUND_HALF_ODD** - Round val to precision decimal places towards the next odd value.
 
 ###Return Value:
 The rounded value
+
+###Note:
+The third parameter is available in the PHP 5.1 and 5.2 version of the QB extension. The constants are, however, not defined.
