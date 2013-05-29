@@ -7,5 +7,4 @@ lcg_value() returns a pseudo-random number in the range of (0, 1). The function 
 ###Return Value:
 A pseudo random float value in the range of (0, 1).
 
-###Notes:
-lcg_value() always returns a scalar presently. In future versions of QB, the function will return an array of different pseudo-random numbers when its return value is assigned to an array. Do not write code that relies on the present behavior, where the same pseudo-random number would be assigned to all array elements.
+The return type and size of lcg_value() is controlled by the context of how the return value is used. If you assign lcg_value() to an array with four elements, four different pseudo-numbers will be returned.
