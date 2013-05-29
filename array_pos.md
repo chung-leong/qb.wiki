@@ -2,7 +2,7 @@ array_pos — Find the position of the first occurrence of a array in an array
 
 `int32 array_pos ( array $haystack, array $needle [, int32 $offset] )`
 
-array_pos() finds the numeric position of the first occurence of ***needle*** in ***haystack***. It's the generalized version of [strpos]().
+array_pos() finds the numeric position of the first occurence of ***needle*** in ***haystack***. It's the generalized version of [[strpos]]().
 
 ###Parameters:
 > ***haystack*** - The array to perform the search on.
