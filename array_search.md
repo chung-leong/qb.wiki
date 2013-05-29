@@ -10,7 +10,7 @@ array_search() searches ***haystack*** for ***needle*** and returns its position
 > ***haystack*** - The array to perform the search on.
 
 ###Return Value:
-The array index at which ***needle*** was found or -1 if ***needle*** does not appear in ***array***.
+The array index at which ***needle*** was found or -1 if ***needle*** does not appear in ***haystack***.
 
 ###Notes:
 ![Warning](images/warning.png) Unlike in regular PHP, array_search() returns -1 on failure in PHP+QB and not **false**. 
