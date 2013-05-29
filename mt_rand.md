@@ -14,6 +14,6 @@ If called without the optional min, max arguments mt_rand() returns a pseudo-ran
 > ***max*** - The highest value to return. It can be a scalar or an array.
 
 ###Return Values:
-A pseudo-random number between ***min*** and ***max*** when the two parameters are provided. When they are not, the range is determined by the type of the variable to which the return value is assigned. If $a = mt_rand() and $a is _uint8_, then the pseudo-number returned will be between 0 and 255. If the variable is _int32_ instead, the range becomes �2,147,483,648 to 2,147,483,647. If ***min*** or ***max*** is an array, then the return value is also an array, the size of which match the larger or ***min*** and ***max***.
+A pseudo-random number between ***min*** and ***max*** when the two parameters are provided. When they are not, the range is determined by the type of the variable to which the return value is assigned. If $a = mt_rand() and $a is _uint8_, then the pseudo-number returned will be between 0 and 255. If the variable is _int32_ instead, the range becomes -2,147,483,648 to 2,147,483,647. If ***min*** or ***max*** is an array, then the return value is also an array, the size of which match the larger or ***min*** and ***max***.
 
 The return type and size of mt_rand() is controlled by the context of how the return value is used. If you assign mt_rand() to an array with four elements, four different pseudo-numbers will be returned.
