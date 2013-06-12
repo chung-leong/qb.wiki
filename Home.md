@@ -2,13 +2,16 @@
 
 * [[Introduction]]
 * [[Differences between PHP and PHP&#43;QB]]
-* [[Installation]]
+* Installation
+  * [[Linux|Installation on Linux]]
+  * [[Mac OSX|Installation on Mac OSX]]
+  * [[Windows|Installation on Widows]]
 * [[Configuration directives]]
 * [[Compiling functions for QB]]
 * [[Importing Pixel Bender kernels]]
 * [[Types]]
   * [[Type declarations]]
-  * [[Type promotion]]
+  * [[Type conversion]]
   * [[Behavior of arrays in QB]]
 * [[Intrinsic functions]]
   * Array functions
