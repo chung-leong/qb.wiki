@@ -5,7 +5,7 @@
 * Installation
   * [[Linux|Installation on Linux]]
   * [[Mac OSX|Installation on Mac OSX]]
-  * [[Windows|Installation on Widows]]
+  * [[Windows|Installation on Windows]]
 * [[Configuration directives]]
 * [[Compiling functions for QB]]
 * [[Importing Pixel Bender kernels]]
