@@ -108,6 +108,8 @@
   * Miscellaneous functions 
      * [[define]]
      * [[defined]]
+  * Pixel manipulation functions
+     * [[blend]]
   * Trigonometric functions
      * [[acos]]
      * [[acosh]]
