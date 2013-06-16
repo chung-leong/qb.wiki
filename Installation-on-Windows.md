@@ -1,5 +1,3 @@
-## Installation on Windows
-
 [Download](downloads) the correct QB binary for the version of PHP installed on your system. Choose the thread-safe version if PHP is used in a threaded environment (most likely). Otherwise choose the non-thread-safe version.
 
 Uncompress the package and copy php_qb.dll to the PHP extension folder.
