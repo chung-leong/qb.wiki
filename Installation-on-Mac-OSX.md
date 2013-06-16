@@ -37,7 +37,7 @@ Open php.ini in a text editor and copy the contents of qb.ini into it.
 
 A <a href="http://mxcl.github.io/homebrew/">Homebrew</a> formula for QB is available. You can compile QB with the following command:
 
-```
+```sh
 brew install https://raw.github.com/chung-leong/qb/homebrew/php-qb.rb
 ```
 
