@@ -8,8 +8,6 @@ There are two ways you can compile QB: using the full PHP source code or using p
 
 First, make sure phpize is available. In a console, type phpize. If the response is “command not found,” then phpize is not installed on your computer. phpize is part of the PHP development package. In Debian distros, the package is known as "php5-dev". In distros that use RPM, it is called "php-devel". Install it by running the appropriate command.
 
-On OSX, phpize should be available by default (starting from Leopard).
-
 Download the QB source tarball and uncompress it. In a console, cd to the directory containing the QB source code. Enter the command `phpize`. You should get a response resembling the following:
 
 ```
@@ -26,7 +24,7 @@ Run `make` to start the compilation process. It could take a long time. On a sys
 
 Run `make install` to copy the compiled shared library to the expected location. 
 
-Open php.ini in a text editor. Add the line `extension=qb.so` in the "Dynamic extension" section. Be sure to edit the correct file: There could be more than one copy of php.ini on your system if the command-line version of PHP is installed alongside the web-server plug-in.
+Open php.ini in a text editor and add the contents of qb.ini. Be sure to edit the correct file: There could be more than one copy of php.ini on your system if the command-line version of PHP is installed alongside the web-server plug-in.
 
 On many Linux distro, you can activate the extension simply by copying `qb.ini` into `/etc/php.d` or `/etc/php`.
 
