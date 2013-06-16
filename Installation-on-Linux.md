@@ -8,7 +8,7 @@ There are two ways you can compile QB: using the full PHP source code or using p
 
 First, make sure phpize is available. In a console, type phpize. If the response is “command not found,” then phpize is not installed on your computer. phpize is part of the PHP development package. In Debian distros, the package is known as "php5-dev". In distros that use RPM, it is called "php-devel". Install it by running the appropriate command.
 
-Download the QB source tarball and uncompress it. In a console, cd to the directory containing the QB source code. Enter the command `phpize`. You should get a response resembling the following:
+[Download](downloads) the QB source tarball and uncompress it. In a console, cd to the directory containing the QB source code. Enter the command `phpize`. You should get a response resembling the following:
 
 ```
 PHP Api Version:         20090626
