@@ -1,5 +1,3 @@
-## Installation on Linux
-
 The preferred installation method in the Linux is to compile from source code. Compilation of the QB virtual machine does take an extraordinary amount of memory, however. For this reason, [[binary packages|downloads]] are made available for selected Linux distros in the event that your system is resource-constraint. The installation process is essentially the same as that of [[Windows|Installation on Windows]]: download the correct package, copy qb.so to the extension directory, and activate it in php.ini.
 
 ## Compiling QB from source
