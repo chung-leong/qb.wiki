@@ -26,7 +26,7 @@ Run `make install` to copy the compiled shared library to the expected location.
 
 Open php.ini in a text editor and add the contents of qb.ini. Be sure to edit the correct file: There could be more than one copy of php.ini on your system if the command-line version of PHP is installed alongside the web-server plug-in.
 
-On many Linux distro, you can activate the extension simply by copying `qb.ini` into `/etc/php.d` or `/etc/php`.
+On many Linux distros, you can activate the extension simply by copying `qb.ini` into `/etc/php.d` or `/etc/php`.
 
 ### Compiling QB with full PHP tarball
 
