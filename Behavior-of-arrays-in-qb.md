@@ -4,4 +4,4 @@ Arrays in PHP+QB are extremely simple by comparison. They are what’re commonly
 
 Arrays in PHP+QB can either be fixed in length or expandable. The dimensions of an array are declared in a function’s Doc Comment section. A declared length of ‘*’ means an array is expandable. When a dimension is omitted (e.g. float32[]), then it is determined by what is passed to the function in case of function parameters, or the dimension of the array initializer in case of local or static variables.
 
-Expandable arrays will grow in size as you add elements to them. Currently they do not shrink automatically, however. To reduce the size of an expandable array, you have to use [[unset]]() or [[array_resize]]().
+Expandable arrays will grow in size as you add elements to them. Currently they do not shrink automatically, however. To reduce the size of an expandable array, you have to use unset() or [[array_resize]]().
