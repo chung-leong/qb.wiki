@@ -19,3 +19,8 @@ The use of fixed-length arrays will generally result in better-performing code. 
 
 ```
 
+or for a class variable:
+
+```php
+/** @var int32[4] */
+```
