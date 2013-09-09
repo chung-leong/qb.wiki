@@ -12,6 +12,9 @@
 * [[Types]]
   * [[Type declarations]]
   * [[Type conversion]]
+  * [[Strings]]
+  * [[GD images]]
+  * [[Files]]
   * [[Behavior of arrays in QB]]
 * [[Intrinsic functions]]
   * Array functions
