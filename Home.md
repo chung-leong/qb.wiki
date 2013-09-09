@@ -16,7 +16,6 @@
   * [[GD image]]
   * [[File]]
   * [[Type conversion]]
-  * [[Behavior of arrays in QB]]
 * [[Intrinsic functions]]
   * Array functions
      * [[any]]
