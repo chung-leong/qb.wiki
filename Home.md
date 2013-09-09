@@ -16,6 +16,7 @@
   * [[GD image]]
   * [[File]]
   * [[Type conversion]]
+  * [[Type casting]]
 * [[Intrinsic functions]]
   * Array functions
      * [[any]]
