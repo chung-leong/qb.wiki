@@ -57,3 +57,40 @@ imagejpeg($image);
 ```
 
 You can defer the compilation process by passing **QB_START_DEFERRAL** to qb_compile(). Subsequent calls to qb_compile() would then merely queue up a list of functions. To compile everything at the same time, call qb_compile() with **QB_END_DEFERRAL** as parameter. If native compilation is switched on, QB would only invoke the C compiler once, placing all functions into a single module.
+
+###Compiling Anonymous Function
+
+To compile an anonymous function, pass the function object to qb_compile() as the first parameter and the type declaration as the second parameter. The type declaration should be an associative array where the keys hold the tags while the values hold the text that normally follows a tag.
+
+Example:
+```php
+<?php
+
+$a = function($a, $b) {
+	$a += 5;
+	$b *= 5;
+	echo "$a $b\n";
+	return $a + $b;
+};
+
+$decl = array(
+	'engine' => 'qb',
+	'param' => array(
+		'int32 $a', 
+		'int32 $b',
+	),
+	'return' => 'uint32'
+);
+
+qb_compile($a, $decl);
+
+echo $a(7, 6), "\n";
+
+?>
+```
+
+QB currently cannot handle closures. Functions that utilize the *use ($variable)* construct will not be compiled correctly.
+
+###Generator Function
+
+QB currently does not support generator.
