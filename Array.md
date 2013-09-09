@@ -24,3 +24,15 @@ or for a class variable:
 ```php
 /** @var int32[4] */
 ```
+
+If a PHP array passed to a PHP+QB function has more elements than declared, QB will raise a fatal error. If it has less, the missing elements will be initialized to zero.
+
+###Multidimensional Array###
+
+Unlike in regular PHP, subarrays of multidimensional arrays in PHP+QB must all share the same length. A multidimensional array is in reality just a linear array. For example, if $a is declared to be int32[4][4], under the hood $a is really a int32[16]. When you access $a[$i][$j], QB will calculate the actual index by multiplying $i by 4 and add $j to it.
+
+Currently, it's possible to have arrays with up to 64 dimensions.
+
+###Variable-length Array###
+
+There are two kinds of variable-length arrays in PHP+QB: expanding and non-expanding. The non-expanding kind is typically used for function parameters, where you do not know in advance how many elements the input will have. 
