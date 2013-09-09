@@ -1,3 +1,10 @@
+### qb.column_major_matrix
+
+Use column-major matrix convention instead of row-major. Should be set prior to calls to qb_compile().
+
+(introduced in version 1.4)
+
+Default: ***on***
 ### qb.allow_native_compilation
 
 Allow compilation to native code. This option can only be set in php.ini.
