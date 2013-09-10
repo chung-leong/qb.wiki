@@ -25,7 +25,13 @@ or for a class variable:
 /** @var int32[4] */
 ```
 
+Constants can be used in place of numbers. Starting from version 1.4, QB will look for a class constant with a given name before checking the global namespace.
+
 If a PHP array passed to a PHP+QB function has more elements than declared, QB will raise a fatal error. If it has less, the missing elements will be initialized to zero.
+
+###Array with Named Elements###
+
+Instead of a number, you can place a list of comma-delimited names between the brackets. Doing so allows you to access array elements by name. For example, both *float32[4]* and *float32[r,b,g,a]* are four-element arrays, but the use of latter means you can specify the first element with *$p->r* instead of *$p[0]*. 
 
 ###Multidimensional Array###
 
