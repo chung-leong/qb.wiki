@@ -118,3 +118,8 @@ A 16-bit integer takes up two bytes. A string with six bytes thus becomes an arr
 
 Conversion to the other primitive types work in the same manner. It's also possible to provide a string to a parameter that was declared as a multi-dimensional array, as long as the length of the string is compatible. As for example, if a parameter is declared to be float64[][8], the length of the string must be a multiple of 8 * sizeof(float64) = 64.
 
+Where possible, the QB VM will reuse the bytes inside the string directly instead of creating a copy. This means passing even very large arrays to a PHP+QB function can be done efficiently. 
+
+###Unicode String###
+
+UTF-8 strings can be decoded to and from arrays of uint16 or uint32 using [[utf8_decode]] and [[utf8_encode]].
