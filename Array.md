@@ -31,7 +31,7 @@ If a PHP array passed to a PHP+QB function has more elements than declared, QB w
 
 ###Array with Named Elements###
 
-Instead of a number, you can place a list of comma-delimited names between the brackets. Doing so allows you to access array elements by name. For example, both *float32[4]* and *float32[r,b,g,a]* are four-element arrays, but the use of latter means you can specify the first element with *$p->r* instead of *$p[0]*. 
+Instead of a number, you can place a list of comma-delimited names between the brackets. Doing so allows you to access array elements by name. For example, both *float32[4]* and *float32[r,b,g,a]* are four-element arrays, but the use of latter means you can specify its first element with *$pixel->r* instead of *$pixel[0]*. 
 
 ###Multidimensional Array###
 
