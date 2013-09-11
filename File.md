@@ -8,3 +8,4 @@ If your code modify a parameter that isn't passed by reference, QB will not map 
 
 If QB is unable to map a file for one or another, it will allocate a block of memory and load in it contents. Then on return, QB will write the in-memory contents to the file if the parameter was passed by reference.
 
+The configuration directive [[qb.allow_memory_map|Configuration Directives#qballow_memory_map]] controls whether the use of memory-mapped files is allowed.
