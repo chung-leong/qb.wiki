@@ -6,7 +6,7 @@ The following type declarations are possible:
 
 ###float32[][][4]
 
-This is the most common format. Each pixel is a four-element array of 32-bit floating point numbers, each of which represents ones of the four channels: red, green, blue, and alpha. The value of each channel varies between 0 and 1. A white pixel that is fully opaque is [1, 1, 1, 1], while a black pixel that is half transparent is [0, 0, 0, 0.5]. When changes are copied back into the original GD image upon return, QB will clamp all values to within the acceptable range: negative values become 0, while values greater than 1 become 1. 
+This is the most common format. Each pixel is a four-element array of 32-bit floating point numbers, each of which represents one of the four channels: red, green, blue, and alpha. The value of each channel varies between 0 and 1. A white pixel that is fully opaque is [1, 1, 1, 1], while a black pixel that is half transparent is [0, 0, 0, 0.5]. When changes are copied back into the original GD image upon return, QB will clamp all values to within the acceptable range: negative values become 0, while values greater than 1 become 1. 
 
 Two initial dimensions are left undefined to accommodate incoming images of various sizes. The first dimension are the scanlines of the image. The expression `count($image)` therefore yields the height of the image. The second dimension are the pixels in a given scanline. The expresion `count($image[0])` yields the width of the image.
 
@@ -65,3 +65,23 @@ Analogous to float32[][4], with a single luminance channel.
 ###float64[][1]
 
 64-bit version of float32[][1].
+
+##Integer Representations
+
+###uint8[][][4]
+
+Each pixel is a four-element array of 8-bit unsigned integers, each of which represents ones of the four channels: red, green, blue, and opacity. Red, green, and blue vary between 0 and 255. Opacity varies between 0 and 127, with 0 meaning fully transparent and 127 meaning fully opaque. 
+
+The sampling functions do not support this or any of the integer formats.
+
+###uint8[][4]
+
+Similar to uint8[][][4], except the pixels are stored in a single linear array.
+
+###uint32[][]
+
+Each pixel is a 32-bit unsigned integer. Essentially the same as uint8[][4], but with the bytes packed into a 32-bit integer.
+
+###uint32[]
+
+Similar to uint32[][], except the pixels are stored in a single linear array.
