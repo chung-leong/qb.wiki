@@ -11,13 +11,18 @@ Example:
  */
 function test_function() {
 	$a = 1234.5678;
-	echo int32($a), "\n";
-	echo int8($a), "\n";
-	echo char($a), "\n";
+	echo uint32($a), "\n";
+	echo uint8($a), "\n";
 }
 
 qb_compile();
 test_function();
 
 ?>
+```
+
+Result:
+```
+1234
+210
 ```
