@@ -47,6 +47,11 @@ function test_function() {
 	array_resize($a, 4, 2);
 	echo "$a\n";
 	// [[1, 2], [4, 5], [7, 8], [0, 0]]
+
+	// shrink first dimension to 2 
+	array_resize($a, 2);
+	echo "$a\n";
+	// [[1, 2], [4, 5]]
 }
 
 qb_compile();
