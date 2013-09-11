@@ -37,9 +37,10 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 
 ## Mac OSX
 
-* [PHP 5.4 (64-bit)](https://php-qb.googlecode.com/files/qb-1.3-php-5.4-osx-64bit-sse3.dmg)
-* [PHP 5.4 (32-bit)](https://php-qb.googlecode.com/files/qb-1.3-php-5.4-osx-32bit-sse3.dmg)
-* [PHP 5.3 (32-bit)](https://php-qb.googlecode.com/files/qb-1.3-php-5.3-osx-32bit-sse3.dmg)
+* [PHP 5.5 (64-bit)](https://php-qb.googlecode.com/files/qb-1.4-php-5.5-osx-64bit-sse3.dmg)
+* [PHP 5.4 (64-bit)](https://php-qb.googlecode.com/files/qb-1.4-php-5.4-osx-64bit-sse3.dmg)
+* [PHP 5.4 (32-bit)](https://php-qb.googlecode.com/files/qb-1.4-php-5.4-osx-32bit-sse3.dmg)
+* [PHP 5.3 (32-bit)](https://php-qb.googlecode.com/files/qb-1.4-php-5.3-osx-32bit-sse3.dmg)
 
 ## Windows
 
