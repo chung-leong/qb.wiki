@@ -2,7 +2,7 @@ define — Defines a named constant
 
 `define( string $name , number $value )`
 
-define() defines a named constant at compile-time.
+define() defines a named constant at compile-time. When used in a conditional block, the conditional expression should be resolvable at compile-time as well. Otherwise the constant will always be defined when qb_compile() is called.
 
 ###Parameters
 > ***name*** - The name of the constant.
