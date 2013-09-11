@@ -16,7 +16,7 @@ The shorthand **image4** or **image** can be used to specify this format.
 
 ###float32[][][3]
 
-Similar to float32[][][4] but with the alpha channel omitted.
+Like float32[][][4] but with the alpha channel omitted.
 
 The shorthand **image3** can be used to specify this format.
 
@@ -28,3 +28,40 @@ A monochrome image. The sole channel is luminance, calculated from the RGB value
 
 The sampling functions do not currently support monochrome images.
 
+###float32[][4]
+
+Similar to float32[][][4], except the pixels are stored in a single linear array, making it possible to scan through all of them in a single foreach() loop. 
+
+The absence of the image's width and height means the sampling functions cannot be used. 
+
+###float32[][3]
+
+Analogous to float32[][4], with three channels.
+
+###float32[][1]
+
+Analogous to float32[][4], with a single luminance channel.
+
+###float64[][][4]
+
+64-bit version of float32[][][4]. The higher precision offers by double-precision floating point will generally not lead to any perceptible difference in the output image. 
+
+###float64[][][3]
+
+64-bit version of float32[][][3].
+
+###float64[][][1]
+
+64-bit version of float32[][][1].
+
+###float64[][4]
+
+64-bit version of float32[][4]. 
+
+###float64[][3]
+
+64-bit version of float32[][3].
+
+###float64[][1]
+
+64-bit version of float32[][1].
