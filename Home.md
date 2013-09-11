@@ -56,6 +56,9 @@
      * [[sort]]
      * [[shuffle]]
      * [[sizeof]]
+  * Compile-time functions 
+     * [[define]]
+     * [[defined]]
   * Complex number function
      * [[cabs]]
      * [[carg]]
@@ -119,9 +122,6 @@
      * [[transform]]
      * [[transpose]]
      * [[vm_mult]]
-  * Miscellaneous functions 
-     * [[define]]
-     * [[defined]]
   * Pixel functions
      * [[blend]]
      * [[hsl2rgb]]
