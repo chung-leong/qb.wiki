@@ -12,3 +12,19 @@ Two initial dimensions are left undefined to accommodate incoming images of vari
 
 The intrinsic function [[sample_bilinear]] and [[sample_nearest]] can be used to obtain color values from non-integer, "off-the-grid" coordinates.
 
+The shorthand **image4** or **image** can be used to specify this format.
+
+###float32[][][3]
+
+Similar to float32[][][4] but with the alpha channel omitted.
+
+The shorthand **image3** can be used to specify this format.
+
+###float32[][][1]
+
+A monochrome image. The sole channel is luminance, calculated from the RGB values using the following formula:
+
+> L = R * 0.299 * + G * 0.587 + B * 0.114
+
+The sampling functions do not currently support monochrome images.
+
