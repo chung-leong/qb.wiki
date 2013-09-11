@@ -26,3 +26,5 @@ Result:
 1234
 210
 ```
+
+In the example above, casting the float64 number to uint32 leads to the loss of the fractional part. Casting to uint8 leads to an integer overflow, reducing the value to 1234 % 256 = 210. 
