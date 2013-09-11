@@ -10,4 +10,4 @@ define() defines a named constant at compile-time. When used in a conditional bl
 > ***value*** - The value of the constant; only scalar and null values are allowed. 
 
 ###Return Value
-**true*** on success or **false** on failure.
+**true** on success or **false** on failure.
