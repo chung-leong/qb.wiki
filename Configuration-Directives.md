@@ -40,7 +40,7 @@ Default: ***on***
 ***
 ### qb.allow_memory_map
 
-Allow the use of memory mapped files. If this option to turned off and a file resource is passed to a PHP+QB function, the file in its entity would be read into memory instead. 
+Allow the use of memory mapped files. If this option to turned off and a file resource is passed to a PHP+QB function, the file in its entirety would be read into memory instead. 
 
 This option can only be set in php.ini. 
 
