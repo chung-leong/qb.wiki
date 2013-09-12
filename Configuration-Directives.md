@@ -5,6 +5,7 @@ Use column-major matrix convention instead of row-major. Should be set prior to 
 (introduced in version 1.4)
 
 Default: ***on***
+***
 ### qb.allow_native_compilation
 
 Allow compilation to native code. This option can only be set in php.ini.
