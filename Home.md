@@ -57,8 +57,22 @@
      * [[shuffle]]
      * [[sizeof]]
   * Compile-time functions 
+	 * [[class_exists]]
      * [[define]]
      * [[defined]]
+	 * [[function_exists]]
+	 * [[getenv]]
+	 * [[get_cfg_var]]
+	 * [[ini_alter]]
+	 * [[ini_get]]
+	 * [[ini_set]]
+	 * [[ini_restore]]
+	 * [[method_exists]]
+	 * [[phpversion]]
+	 * [[property_exists]]
+	 * [[putenv]]
+	 * [[version_compare]]
+	 * [[zend_version]]
   * Complex number function
      * [[cabs]]
      * [[carg]]
@@ -122,6 +136,9 @@
      * [[transform]]
      * [[transpose]]
      * [[vm_mult]]
+  * Multi-core execution functions
+     * [[fork]]
+     * [[spoon]]
   * Pixel functions
      * [[blend]]
      * [[hsl2rgb]]
@@ -151,6 +168,9 @@
      * [[rand]]
      * [[mt_rand]]
   * String functions
+     * [[doubleval]]
+     * [[floatval]]
+     * [[intval]]
      * [[pack_be]]
      * [[pack_le]]
      * [[strlen]]
