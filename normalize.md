@@ -9,3 +9,6 @@ normalize() normalizes the vector ***x***. Each of the vector's components is di
 
 ###Return Value:
 Normalized ***x***. The size of the return value will match that of ***x***.
+
+###Version
+1.0 and above.

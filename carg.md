@@ -9,3 +9,6 @@ carg() returns the argument complex number ***z***.
 
 ###Return Value:
 The absolute value of ***z***. If ***z*** is a multidimensional array, the return value will be an array whose size is the number of subarrays in ***z***.
+
+###Version
+1.0 and above. 

@@ -11,3 +11,6 @@ in_array() searches ***haystack*** for ***needle***.
 
 ###Return Value:
 **true** if needle is found in the array and **false** otherwise.
+
+###Version
+1.0 and above.

@@ -9,3 +9,6 @@ Returns the arc cosine of ***x*** in radians. acos() is the complementary functi
 
 ###Return Values:
 The arc cosine of ***x*** in radians. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above.

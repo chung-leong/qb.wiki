@@ -14,3 +14,5 @@ array_diff() compares ***array1*** against ***array2*** and returns the differen
 ###Return Value:
 An array containing all the entries from ***array1*** that are not present in any of the other arrays.
 
+###Version
+1.4 and above.

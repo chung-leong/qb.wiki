@@ -12,3 +12,6 @@ The largest integral value not greater than ***x***. If ***x*** is an array, the
 
 ###Notes:
 floor(-3.8) == -4.0 and not -3.0
+
+###Version
+1.0 and above.

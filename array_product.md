@@ -9,3 +9,6 @@ array_product() returns the product of values in an array.
 
 ###Return Value:
 The product  of values in ***array***.
+
+###Version
+1.0 and above.

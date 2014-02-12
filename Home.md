@@ -149,6 +149,10 @@
      * [[rgb2hsv]]
      * [[sample_nearest]]
      * [[sample_bilinear]]
+  * Time functions
+     * [[time]]
+     * [[gettimeofday]]
+     * [[microtime]]
   * Trigonometric functions
      * [[acos]]
      * [[acosh]]

@@ -1,6 +1,6 @@
 array_splice — Remove a portion of the array and replace it with something else
 
-`array array_splice ( array &$input , uint32 $offset [, uint32 $length = 0 [, array $replacement ]] )`
+`array array_splice ( array &$input , int32 $offset [, int32 $length = 0 [, array $replacement ]] )`
 
 array_splice() removes the elements designated by ***offset*** and ***length*** from ***input***, and replaces them with the elements of ***replacement***, if supplied.
 
@@ -19,5 +19,5 @@ If ***offset*** and ***length*** are such that nothing is removed, then the elem
 ###Return Values
 An array consisting of the extracted elements.
 
-###Notes
-Unlike the regular PHP version of the function, neither ***offset*** or ***length*** can be negative. 
+###Version
+1.0 and above. Prior to version 2.0, neither ***offset*** or ***length*** can be negative. 

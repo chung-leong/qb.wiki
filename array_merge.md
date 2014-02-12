@@ -13,3 +13,6 @@ array_merge() merges the elements of one or more arrays together so that the val
 
 ###Return Value:
 An array containing the elements in ***array1***, ***array2***, and any other arrays.
+
+###Version
+1.4 and above.

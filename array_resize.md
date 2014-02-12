@@ -62,3 +62,6 @@ test_function();
 
 ###Notes
 If ***array*** had came from a GD image and the parameter was passed by reference, the image will be resize accordingly when the PHP+QB function returns. A fatal error will occur if the new width or height is zero.
+
+###Version
+1.4 and above.

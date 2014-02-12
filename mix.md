@@ -13,3 +13,6 @@ mix() calculates ***x*** \* ( 1 - ***a*** ) + y * ***a***. If ***a*** is 0, the 
 
 ###Return Value:
 A number between ***x*** and ***y***. If ***x***, ***y***, or ***a*** is an array, then return value is also an array, the size of which match the largest of the three.
+
+###Version
+1.0 and above.

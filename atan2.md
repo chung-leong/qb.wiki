@@ -13,3 +13,7 @@ The function returns the result in radians, which is between -PI and PI (inclusi
 
 ###Return Value:
 The arc tangent of ***y*** / ***x*** in radians. If ***x*** or ***y*** is an array, the return value will also be an array, the size of which matches the larger of ***x*** and ***y***.
+
+###Version
+1.0 and above. 
+

@@ -9,3 +9,6 @@ rgb_demult() divides the red, blue, and green values of a pixel by its alpha val
 
 ###Return Value:
 An array containing RGBA values that are no longer pre-multiplied. The return value will have the same length as ***pixel***.
+
+###Version
+1.4 and above.

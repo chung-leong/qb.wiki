@@ -13,3 +13,7 @@ range() creates an array containing a range of elements.
 
 ###Return Value:
 An array of elements from ***start*** to ***end***, inclusive.
+
+###Version
+1.4 and above.
+

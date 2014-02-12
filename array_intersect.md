@@ -13,3 +13,6 @@ array_intersect() compares ***array1*** against ***array2*** and returns an arra
 
 ###Return Value:
 A variable-length array containing all the element from ***array1*** that are present in all of the other arrays.
+
+###Version
+1.4 and above.

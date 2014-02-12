@@ -12,3 +12,6 @@ is_infinite() returns **true** if ***x*** is infinite and **false** otherwise.
 
 ###Notes
 is_infinite() _does not_ return -1 when ***x*** is **-INF**.
+
+###Version
+1.0 and above.

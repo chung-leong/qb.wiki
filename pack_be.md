@@ -9,3 +9,6 @@ pack_be() returns the binary representation in big-endian format of an integer o
 
 ###Return Value
 A binary string containing ***num***.
+
+###Version
+1.0 and above.

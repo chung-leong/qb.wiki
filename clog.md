@@ -9,3 +9,6 @@ clog() computes natural logarithm of complex number ***z***.
 
 ###Return Value:
 The logarithm of ***z*** to base _e_. The size of the return value will match that of ***z***.
+
+###Version
+1.0 and above. 

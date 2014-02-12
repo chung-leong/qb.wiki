@@ -20,13 +20,19 @@ Like float32[][][4] but with the alpha channel omitted.
 
 The shorthand **image3** can be used to specify this format.
 
-###float32[][][1]
+###float32[][][2]
 
-A monochrome image. The sole channel is luminance, calculated from the RGB values using the following formula:
+A monochrome image with alpha. The first channel is luminance, calculated from the RGB values using the following formula:
 
 > L = R * 0.299 * + G * 0.587 + B * 0.114
 
-The sampling functions do not currently support monochrome images.
+The shorthand **image2** can be used to specify this format.
+
+###float32[][][1]
+
+A monochrome image. The sole channel is luminance.
+
+The shorthand **image1** can be used to specify this format.
 
 ###float32[][4]
 
@@ -37,6 +43,10 @@ The absence of the image's width and height means the sampling functions cannot 
 ###float32[][3]
 
 Analogous to float32[][4], with three channels.
+
+###float32[][2]
+
+Analogous to float32[][4], with two channels.
 
 ###float32[][1]
 
@@ -50,6 +60,10 @@ Analogous to float32[][4], with a single luminance channel.
 
 64-bit version of float32[][][3].
 
+###float64[][][2]
+
+64-bit version of float32[][][2].
+
 ###float64[][][1]
 
 64-bit version of float32[][][1].
@@ -61,6 +75,10 @@ Analogous to float32[][4], with a single luminance channel.
 ###float64[][3]
 
 64-bit version of float32[][3].
+
+###float64[][2]
+
+64-bit version of float32[][2].
 
 ###float64[][1]
 

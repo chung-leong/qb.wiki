@@ -14,3 +14,6 @@ An array containing Unicode code-points of the characters in ***data***.
 
 ###Notes:
 ![Warning](images/warning.png) The action performed by utf8_decode() in PHP+QB is entirely different from what it does in regular PHP.
+
+###Version
+1.0 and above.

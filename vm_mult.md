@@ -11,3 +11,6 @@ vm_mult() multiplies the vector ***v*** by the matrix ***m***.
 
 ###Return Value:
 Matrix product of ***v*** and ***m***. If either ***v*** contains multiple vectors or ***m*** contains multiple matrices, the return value will be an array of vectors.
+
+###Version
+1.0 and above.

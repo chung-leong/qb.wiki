@@ -37,3 +37,6 @@ function mirror(&$image) {
 	}
 }
 ```
+
+###Version
+1.0 and above.

@@ -13,3 +13,6 @@ array_pad() returns a copy of ***input*** padded to size specified by ***pad_siz
 
 ###Return Value:
 A copy of ***input*** padded to size specified by ***pad_size***.
+
+###Version
+1.0 and above.

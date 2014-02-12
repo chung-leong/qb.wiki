@@ -13,3 +13,6 @@ unpack_le() unpacks a little-endian integer or floating stored in a byte array.
 
 ###Return Value:
 A unpacked number. 
+
+###Version
+1.0 and above.

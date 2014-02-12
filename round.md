@@ -22,4 +22,9 @@ round() returns the rounded value of ***value*** to specified ***precision*** (n
 The rounded value
 
 ###Note:
-The third parameter is available in the PHP 5.1 and 5.2 version of the QB extension. The constants are, however, not defined.
+The third parameter is available in the 5.2 version of the QB extension. The constants are, however, not defined.
+
+The function is significantly faster when ***precision*** and ***mode*** are omitted.
+
+###Version
+1.0 and above.

@@ -11,3 +11,6 @@ pow() returns ***z*** raised to the power of ***exp***.
 
 ###Return Value:
 ***z*** raised to the power of ***exp***. The size of the return value will match that of the larger of ***z*** and ***exp***.
+
+###Version
+1.0 and above. 

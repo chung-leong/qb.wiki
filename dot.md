@@ -11,3 +11,6 @@ dot() computes the dot product of ***x*** and ***y***.
 
 ###Return Value:
 The dot product of ***x*** and ***y***. If either ***x*** or ***y*** is a multi-dimensional array, the return value will be an array whose size is the number of vectors in the larger of ***x*** and ***y***.
+
+###Version
+1.0 and above.

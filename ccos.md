@@ -9,3 +9,6 @@ ccos() returns the cosine of ***z***. The ***z*** parameter is a complex number 
 
 ###Return Value:
 The cosine of ***z***. The size of the return value will match that of ***z***.
+
+###Version
+1.0 and above. 

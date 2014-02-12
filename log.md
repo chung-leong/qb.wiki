@@ -9,3 +9,6 @@ log() computes natural logarithm of ***x***.
 
 ###Return Value:
 The logarithm of ***x*** to base _e_. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above.

@@ -9,3 +9,8 @@ deg2rad() converts ***x*** from degrees to the radian equivalent.
 
 ###Return Value:
 The radian equivalent of ***x***. If ***x*** is an array, the result value will also be an array.
+
+Currently, det() will only accept 2x2, 3x3, and 4x4 matrices.
+
+###Version
+1.0 and above.

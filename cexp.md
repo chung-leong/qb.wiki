@@ -9,3 +9,6 @@ cexp() calculates _e_ raised to the power of complex number ***z***.
 
 ###Return Value:
 _e_ to the power of ***z***. The size of the return value will match that of ***z***.
+
+###Version
+1.0 and above. 

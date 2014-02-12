@@ -11,3 +11,6 @@ rgb_premult() multiplies the red, blue, and green values of a pixel by its alpha
 
 ###Return Value:
 An array containing the pre-multiplied RGBA values. The return value will have the same length as ***pixel***.
+
+###Version
+1.4 and above.

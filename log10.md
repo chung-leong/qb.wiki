@@ -9,3 +9,6 @@ log10() computes the base-10 logarithm of ***x***.
 
 ###Return Value:
 The logarithm of ***x*** to base 10. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above.

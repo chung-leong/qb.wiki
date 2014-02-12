@@ -9,3 +9,6 @@ array_shift() shifts the first value of the array off and returns it, shortening
 
 ###Return Value:
 The first value of ***array***.
+
+###Version
+1.0 and above.

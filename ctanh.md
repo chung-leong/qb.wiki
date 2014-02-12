@@ -9,3 +9,6 @@ ctanh() returns the hyperbolic tangent of ***z***.
 
 ###Return Value:
 The hyperbolic tangent of ***z***. The size of the return value will match that of ***z***.
+
+###Version
+1.0 and above.

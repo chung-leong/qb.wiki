@@ -16,3 +16,6 @@ The new length of ***array***.
 
 ###Note:
 array_push() accepts multiple values starting from version 1.4.
+
+###Version
+1.0 and above.

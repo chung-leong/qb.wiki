@@ -25,3 +25,6 @@ function test($a) {
 ```
 
 In the example above, the QB compiler will either include or exclude the line inside the if statement, depending on whether DEBUG is defined. No branch instruction will be generated in either case.
+
+###Version
+1.0 and above.

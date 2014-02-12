@@ -9,3 +9,6 @@ all() returns **true** if all elements in ***list*** are true.
 
 ###Return Value:
 True if all elements in ***list*** are true; false otherwise.
+
+###Version
+1.0 and above.

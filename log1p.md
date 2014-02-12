@@ -19,3 +19,6 @@ if(fabs(x) > 1e-4) {
 	return (-0.5 * x + 1.0) * x;
 }
 ```
+
+###Version
+1.0 and above.

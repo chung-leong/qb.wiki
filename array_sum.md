@@ -9,3 +9,6 @@ array_sum() returns the sum of values in an array.
 
 ###Return Value:
 The sum of values in ***array***.
+
+###Version
+1.0 and above. 

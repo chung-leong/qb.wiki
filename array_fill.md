@@ -13,3 +13,6 @@ array_fill() fills an array with ***num*** entries of the value of the ***value*
 
 ###Return Value:
 The filled array. The return value will have the length ***start_index*** + ***num***.
+
+###Version
+1.4 and above.

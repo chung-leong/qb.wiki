@@ -9,3 +9,6 @@ array_pop() pops and returns the last value of ***array***, shortening it by one
 
 ###Return Value:
 The last value of ***array***.
+
+###Version
+1.0 and above.

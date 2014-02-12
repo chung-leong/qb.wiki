@@ -12,3 +12,6 @@ The reciprocal of the square root of ***x*** or NAN for negative numbers. If ***
 
 ###Notes:
 The result from rsqrt() might have less precision compared to 1 / [[sqrt]]( ***x*** ) due to the use of approximation.
+
+###Version
+1.0 and above.

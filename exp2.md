@@ -9,3 +9,6 @@ exp2() calculates 2 raised to the power of ***x***.
 
 ###Return Value:
 2 to the power of ***x***. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above.

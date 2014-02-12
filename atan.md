@@ -9,3 +9,6 @@ Returns the arc tangent of ***x*** in radians. atan() is the complementary funct
 
 ###Return Value:
 The arc tangent of ***x*** in radians. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above. 

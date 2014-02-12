@@ -13,3 +13,6 @@ unpack_be() unpacks a big-endian integer or floating point stored in a byte arra
 
 ###Return Value:
 A unpacked number. 
+
+###Version
+1.0 and above.

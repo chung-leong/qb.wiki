@@ -13,3 +13,6 @@ array_slice() returns the sequence of elements from ***array*** as specified by 
 
 ###Return Value:
 The slice specified.
+
+###Version
+1.0 and above.

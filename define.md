@@ -11,3 +11,6 @@ define() defines a named constant at compile-time. When used in a conditional bl
 
 ###Return Value
 **true** on success or **false** on failure.
+
+###Version
+1.0 and above.

@@ -9,3 +9,6 @@ Returns the arc sine of ***x*** in radians. asin() is the complementary function
 
 ###Return Value:
 The arc sine of ***x*** in radians. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above. 

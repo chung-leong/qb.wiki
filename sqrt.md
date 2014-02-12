@@ -9,3 +9,6 @@ sqrt() computes the square root of ***x***.
 
 ###Return Values:
 The square root of ***x*** or NAN for negative numbers. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above.

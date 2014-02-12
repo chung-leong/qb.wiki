@@ -59,12 +59,6 @@ Allow debug_backtrace() to see PHP+QB function calls. Normally, QB does not upda
 
 Default: ***off***
 ***
-### qb.debug_with_exact_type
-
-Instruct QB to always send type information to the debugger. 
-
-Default: ***off***
-***
 # Advanced Options
 
 The following directives are used by the developers of QB to debug and optimize it:
@@ -93,15 +87,9 @@ Show error messages from the compiler.
 
 Default: ***off***
 ***
-### qb.show_zend_opcodes
+### qb.show_source_opcodes
 
 Show the Zend opcodes of a PHP function being compiled.
-
-Default: ***off***
-***
-### qb.show_pbj_opcodes
-    
-Show the opcodes of a Pixel Bender kernel that's being imported.
 
 Default: ***off***
 ***

@@ -9,3 +9,6 @@ csinh() returns the hyperbolic sine of ***z***.
 
 ###Return Value:
 The hyperbolic sine of ***z***. The size of the return value will match that of ***z***.
+
+###Version
+1.0 and above.

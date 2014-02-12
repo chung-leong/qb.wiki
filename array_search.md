@@ -14,3 +14,6 @@ The array index at which ***needle*** was found or -1 if ***needle*** does not a
 
 ###Notes:
 ![Warning](images/warning.png) Unlike in regular PHP, array_search() returns -1 on failure in PHP+QB and not **false**. 
+
+###Version
+1.0 and above.

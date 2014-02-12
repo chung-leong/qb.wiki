@@ -9,3 +9,6 @@ csin() returns the sine of ***z***. The ***z*** parameter is a complex number in
 
 ###Return Value:
 The sine of ***z***. The size of the return value will match that of ***z***.
+
+###Version
+1.0 and above.

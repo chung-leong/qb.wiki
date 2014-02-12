@@ -12,3 +12,6 @@ hypot() calculates the length of the hypotenuse of a right-angle triangle with s
 
 ###Return Value:
 Length of the hypotenuse. If ***x*** or ***y*** is an array, then return value is also an array, the size of which match the larger of ***x*** and ***y***.
+
+###Version
+1.0 and above.

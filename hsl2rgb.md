@@ -11,3 +11,6 @@ hsl2rgb() converts an array containing Hue-Saturation-Lightness values to corres
 
 ###Return Value:
 An array containing RGB values. The return value will have the same length as ***pixel***.
+
+###Version
+1.4 and above.

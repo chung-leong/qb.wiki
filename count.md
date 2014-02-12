@@ -12,3 +12,6 @@ Returns the number of elements in ***var***. If ***var*** is a multidimensional 
 
 ###Notes:
 No action actually occurs when you call this function. count() merely returns variables holding an array’s dimensions. 
+
+###Version
+1.0 and above. 

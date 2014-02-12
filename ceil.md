@@ -12,3 +12,6 @@ The smallest integral value not less than ***x***. If ***x*** is an array, the r
 
 ###Notes:
 ceil(-3.8) == -3.0 and not -4.0
+
+###Version
+1.0 and above. 

@@ -9,3 +9,6 @@ exp() calculates _e_ raised to the power of ***x***.
 
 ###Return Value:
 _e_ to the power of ***x***. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above.

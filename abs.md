@@ -9,3 +9,6 @@ abs() returns the absolute value of ***x***.
 
 ###Return Value:
 The absolute value of ***x***. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above.

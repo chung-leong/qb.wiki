@@ -19,3 +19,6 @@ if(fabs(x) < 1e-5) {
 	return exp(x) - 1.0;
 }
 ```
+
+###Version
+1.0 and above.

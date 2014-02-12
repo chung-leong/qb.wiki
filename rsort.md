@@ -9,3 +9,6 @@ rsort() sorts an array in reverse order. Elements will be arranged from highest 
 
 ###Return Value:
 **true**
+
+###Version
+1.0 and above.

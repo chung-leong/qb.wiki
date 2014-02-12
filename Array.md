@@ -1,10 +1,8 @@
 Arrays in PHP are sophisticated data containers. You can put anything into them. Elements can be referenced to by a text string or a number. Different elements could in fact be the same object. An array can even contain itself. Very complicated and useful structures can be built with PHP arrays. This power and flexibility are not cost-free, however. Performance and memory overhead could become unbearably high when working with elements numbered in the millions.
 
-Arrays in PHP+QB are extremely simple by comparison. They are what’re commonly called C-arrays. Essentially, an array in PHP+QB is just a blob of memory. Its elements are simply stored one after another. You can only refer to them using a numeric index. Order of insertion also does not matter in PHP+QB, unlike in regular PHP. $array[0] will always come before $array[1] in a foreach loop in PHP+QB.
+Arrays in PHP+QB are extremely simple by comparison. They are what’re commonly called C-arrays. Essentially, an array in PHP+QB is just a blob of memory. Elements are stored one after another. You can only refer to them using a numeric index. Order of insertion also does not matter in PHP+QB unlike in regular PHP. $array[0] will always come before $array[1] in a foreach loop in PHP+QB.
 
-Arrays in PHP+QB can either be fixed in length or expandable. The dimensions of an array are declared in a function’s Doc Comment section. A declared length of ‘*’ means an array is expandable. When a dimension is omitted (e.g. float32[]), then it is determined by what is passed to the function in case of function parameters, or the dimension of the array initializer in case of local or static variables.
-
-Expandable arrays will grow in size as you add elements to them. Currently they do not shrink automatically, however. To reduce the size of an expandable array, you have to use unset() or [[array_resize]]().
+Arrays in PHP+QB can either be fixed- or variable-length. The dimensions of an array are declared in a function’s Doc Comment section. If a dimension is omitted, '?', or '*', then the array is variable-length.
 
 ###Fixed Length Array###
 
@@ -35,12 +33,14 @@ Instead of a number, you can place a list of comma-delimited names between the b
 
 There must be at least two names on the list. Otherwise the parser will think that you're employing a constant to declare the dimension. 
 
+A string constant may be used to specify the list of names.
+
 ###Multidimensional Array###
 
-Unlike in regular PHP, subarrays of multidimensional arrays in PHP+QB must all share the same length. A multidimensional array is in reality just a linear array. For example, if $a is declared to be int32[4][4], under the hood $a is really a int32[16]. When you access $a[$i][$j], QB will calculate the actual index by multiplying $i by 4 and add $j to it.
+Unlike in regular PHP, subarrays of multidimensional arrays in PHP+QB must all share the same length. A multidimensional array is in reality just a linear array. For example, if $a is declared to be int32[4][4], under the hood $a is really an int32[16]. When you access $a[$i][$j], QB will calculate the actual index by multiplying $i by 4 and add $j to it.
 
-Currently, it's possible to have arrays with up to 64 dimensions.
+Currently, it's possible to have arrays with up to 8 dimensions.
 
 ###Variable-length Array###
 
-There are two kinds of variable-length arrays in PHP+QB: expanding and non-expanding. The non-expanding kind is typically used for function parameters, where you do not know in advance how many elements the input will have. 
+There are two kinds of variable-length arrays in PHP+QB: autovivificious and non-autovivificious. The difference lies in how QB handles assignment to elements at indices beyond the current size. Autovivificious arrays expand automatically to accommodate the operation, whereas non-autovivificious arrays do not--a fatal error arises instead. Use '*' as the dimension to request autovivification. 

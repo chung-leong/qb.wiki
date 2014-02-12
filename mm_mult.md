@@ -11,3 +11,6 @@ mm_mult() multiplies the matrix ***m1*** by the matrix ***m2***.
 
 ###Return Value:
 Matrix product of ***m1*** and ***m2***. If either ***m1*** or ***m2*** contains multiple matrices, the return value will be an array of matrices.
+
+###Version
+1.0 and above.

@@ -16,3 +16,6 @@ transform_rm() uses the row-major matrix convention--i.e. the first dimension is
 
 ###Return Value
 The new coordinates after the transformation. Multiple vectors are return if ***m*** contains multiple matrices or ***v*** contains multiple vectors. 
+
+###Version
+1.4 and above.

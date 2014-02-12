@@ -9,3 +9,6 @@ is_finite() returns **true** if ***x*** is a finite number and **false** otherwi
 
 ###Return Value:
 **true** or **false** depending on whether ***x*** is a finite number. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above.

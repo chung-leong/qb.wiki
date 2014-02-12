@@ -9,3 +9,6 @@ array_unqiue() takes an input array and returns a new array without duplicate va
 
 ###Return Value:
 An array without duplicate values.
+
+###Version
+1.0 and above. 

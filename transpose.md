@@ -10,5 +10,5 @@ transpose() returns the transpose of matrix ***m***.
 ###Return Value:
 Transpose of ***m***. If ***m*** contains multiple matrices, the return value will also be an array of matrices.
 
-###Notes:
-Currently, transpose() will only accept 2x2, 3x3, and 4x4 matrices.
+###Version
+1.0 and above.

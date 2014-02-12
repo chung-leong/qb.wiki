@@ -15,3 +15,6 @@ If the first and only parameter is an array, max() returns the highest value in 
 
 ###Return Value:
 The highest value of the parameters provided.
+
+###Version
+1.0 and above.

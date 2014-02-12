@@ -9,3 +9,6 @@ log2() computes the base-2 logarithm of ***x***.
 
 ###Return Value:
 The logarithm of ***x*** to base 2. If ***x*** is an array, the return value will also be an array.
+
+###Version
+1.0 and above.

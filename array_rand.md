@@ -13,3 +13,6 @@ array_rand() picks one or more random entries out of an array, and returns the k
 
 ###Return Value:
 An array containing keys to the random entries. It is a scalar if ***num_req*** is omitted or is the constant 1.
+
+###Version
+1.0 and above.

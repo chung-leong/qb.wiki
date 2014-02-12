@@ -11,3 +11,6 @@ array_column() returns the values from a single column of the input array, ident
 
 ###Return Value:
 An array of values representing a single column from the input array. 
+
+###Version
+1.4 and above.

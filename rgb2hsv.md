@@ -13,3 +13,6 @@ The range of hue is 0 to 360, while saturation and lightness vary from 0 to 1. I
 
 ###Return Value:
 An array containing HSV values. The return value will have the same length as ***pixel***.
+
+###Version
+1.4 and above.

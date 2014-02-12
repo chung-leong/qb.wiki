@@ -11,3 +11,6 @@ greater_than() compares each element in ***x*** with the corresponding element i
 
 ###Return Value:
 An array of booleans containing the comparison results. The size of the return value will match that of the larger of ***x*** and ***y***.
+
+###Version
+1.0 and above.

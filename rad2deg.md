@@ -9,3 +9,6 @@ rad2deg() converts ***x*** from radians to its degree equivalent.
 
 ###Return Value:
 The degree equivalent of ***x***. If ***x*** is an array, the result value will also be an array.
+
+###Version
+1.0 and above.

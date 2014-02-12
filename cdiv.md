@@ -11,3 +11,7 @@ cdiv() divide ***a*** by ***b*** and results the result.
 
 ###Return Value:
 The quotient of ***a*** and ***b***. The size of the return value will match that of the larger of ***a*** and ***b***.
+
+
+###Version
+1.0 and above. 

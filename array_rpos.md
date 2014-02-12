@@ -16,3 +16,6 @@ The position of where ***needle*** exists relative to the beginning of ***haysta
 
 ###Notes:
 ![Warning](images/warning.png) Unlike strrpos() in regular PHP, array_rpos() returns -1 on failure in PHP+QB and not **false**. 
+
+###Version
+1.0 and above.

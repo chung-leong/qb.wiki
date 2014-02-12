@@ -9,3 +9,6 @@ any() returns **true** if any element in ***list*** is true.
 
 ###Return Value:
 True if any element in ***list*** is true; false otherwise.
+
+###Version
+1.0 and above.

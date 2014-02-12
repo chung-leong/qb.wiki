@@ -9,3 +9,6 @@ array_filter() filters out elements that are zero. The use of a callback functio
 
 ###Return Value:
 An array containing values in ***array*** that are not zero.
+
+###Version
+1.4 and above.

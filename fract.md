@@ -12,3 +12,6 @@ The fractional portion of ***x***. The value will always be positive. If ***x***
 
 ###Notes:
 fract(-3.8) == 0.2 and not -0.8
+
+###Version
+1.0 and above.

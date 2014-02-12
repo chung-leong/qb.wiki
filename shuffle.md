@@ -9,3 +9,6 @@ shuffle() randomizes the order of the elements in an array.
 
 ###Return Value:
 **true**
+
+###Version
+1.0 and above.

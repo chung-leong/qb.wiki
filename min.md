@@ -15,3 +15,6 @@ If the first and only parameter is an array, min() returns the lowest value in t
 
 ###Return Value:
 The lowest value of the parameters provided.
+
+###Version
+1.0 and above.
