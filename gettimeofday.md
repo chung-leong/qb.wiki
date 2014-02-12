@@ -1,0 +1,1 @@
+gettimeofday - Alias of [[microtime]]()

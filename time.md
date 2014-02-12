@@ -1,0 +1,1 @@
+time - Alias of [[microtime]]()
