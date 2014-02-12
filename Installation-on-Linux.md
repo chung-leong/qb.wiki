@@ -26,7 +26,9 @@ This is the method to use if you wish to link QB into PHP statically. If you hav
 
 To compile QB as a shared library instead, use `--enable-qb=shared`.
 
-### Activating QB in Debian-based Distros (Ubunutu, Mint, etc.)
+## Activating QB 
+
+### Debian-based Distros (Ubunutu, Mint, etc.)
 
 Copy qb.so into the PHP extension directory. You can learn the location by running `php -i | grep extension_dir`. 
 
@@ -34,7 +36,7 @@ Copy qb.ini into `/etc/php5/mods-available/`.
 
 Run `sudo php5enmod qb`.
 
-### Activating QB in Red-Hat-based Distros (CentOS, Fedora, etc.)
+### Red-Hat-based Distros (CentOS, Fedora, etc.)
 
 Copy qb.so into the PHP extension directory. You can learn the location by running `php -i | grep extension_dir`. 
 
