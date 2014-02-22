@@ -1,4 +1,4 @@
-If you do not wish to compile QB from source code, you can [download](downloads) a pre-compiled binary. Select the package matching the version of PHP installed on your system. These shared libraries are created for freshly compiled version of PHP. They may or may not work with the executables that comes with the operation system.
+If you do not wish to compile QB from source, you can [download](downloads) a pre-compiled binary. Select the package matching the version of PHP installed on your system. These shared libraries are created for freshly compiled version of PHP. They may or may not work with the executables that comes with the operation system.
 
 Activate the extension by following the instructions below.
 
