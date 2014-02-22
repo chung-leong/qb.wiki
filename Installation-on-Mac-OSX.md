@@ -21,17 +21,12 @@ Zend Extension Api No:   220090626
 On newer versions of OSX, the default C compiler is clang. Compiling QB using this compiler can be problematic. Set the compiler to gcc instead:
 
 ```
-CC=gcc
-export CC
+export CC=gcc
 ```
 
-Enter `./configure --help`. This lists the compilation options available for QB. There are three: `--with-cpu`, `--with-sse` and `–with-avx`. They determine whether the compiler will generate code that makes use of SIMD instructions on x86 processors. Enabling SIMD yields a small performance boost. Most modern CPUs supports SSE 3. Starting from Core 2, Intel CPUs support SSE 4. `--with-cpu` let you specify a CPU family to optimize for. Apple's version of gcc does not recognize "native". 
+Run `./configure`. 
 
-Run `make` to build the extension. The process will take ten to twenty minutes.
-
-Run `make install` to copy the compiled shared library to the extension folder. 
-
-Open php.ini in a text editor and copy the contents of qb.ini into it.
+Run `make` to build the extension. The process might take five to ten minutes.
 
 ##Compiling QB with Homebrew
 
@@ -41,5 +36,8 @@ A <a href="http://mxcl.github.io/homebrew/">Homebrew</a> formula for QB is avail
 brew install https://raw.github.com/chung-leong/qb/homebrew/php-qb.rb
 ```
 
-When the compilation finishes, create a symbolic link to /usr/local/Cellar/php-qb/1.3/qb.so
-in the PHP extension folder. Add the contents of qb.ini to php.ini to activate the extension.
+Run `brew --prefix php-qb` to learn where the Homebrew has placed the files.
+
+## Activating QB 
+
+Copy qb.so to the PHP extension folder. You can learn the location by running `php -i | sed -n 's/extension_dir => \(.*\) => .*/\1/p'`. Copy qb.ini into PHP's configuration folder. You can obtain its location by running `php --ini | sed -n 's/.*ini files in: \(.*\)/\1/p'`. 
