@@ -60,6 +60,8 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 
 ## Mac OSX (64-bit)
 
+* [PHP 5.5](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5-osx-64bit.dmg)
+* [PHP 5.4](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-osx-64bit.dmg)
 * [PHP 5.3](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.3-osx-64bit.dmg)
 
 ***
