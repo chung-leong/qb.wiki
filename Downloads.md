@@ -9,8 +9,8 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 
 ### CentOS
 
-* [PHP 5.3 on CentOS 6.3 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.3-centos-6.3-64bit-sse2.tar.bz2)
-* [PHP 5.3 on CentOS 6.3 (32-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.3-centos-6.3-32bit-sse2.tar.bz2)
+* [PHP 5.3 on CentOS 6.x (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.3-centos-6.3-64bit-sse2.tar.bz2)
+* [PHP 5.3 on CentOS 6.x (32-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.3-centos-6.3-32bit-sse2.tar.bz2)
 
 ### Debian
 
