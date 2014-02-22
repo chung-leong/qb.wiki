@@ -30,7 +30,7 @@ To compile QB as a shared library instead, use `--enable-qb=shared`.
 
 ### Debian-based Distros (Ubunutu, Mint, etc.)
 
-Copy qb.so into the PHP extension directory. You can learn the location by running `php -i | grep extension_dir`. 
+Copy qb.so into the PHP extension directory. You can learn the location by running `php -i | sed -n 's/extension_dir => \(.*\) => .*/\1/p'`. 
 
 Copy qb.ini into `/etc/php5/mods-available/`.
 
@@ -38,7 +38,12 @@ Run `sudo php5enmod qb`.
 
 ### Red-Hat-based Distros (CentOS, Fedora, etc.)
 
-Copy qb.so into the PHP extension directory. You can learn the location by running `php -i | grep extension_dir`. 
+Copy qb.so into the PHP extension directory. You can learn the location by running `php -i | sed -n 's/extension_dir => \(.*\) => .*/\1/p'`. 
 
 Copy qb.ini into `/etc/php.d/`.
 
+### Other Distros
+
+Copy qb.so into the PHP extension directory. You can learn the location by running `php -i | sed -n 's/extension_dir => \(.*\) => .*/\1/p'`. 
+
+In most Linux distros, the configurations of PHP extensions are stored in separate files in a special directory. You can learn the location by running `php --ini | sed -n 's/.*ini files in: \(.*\)/\1/p'`.
