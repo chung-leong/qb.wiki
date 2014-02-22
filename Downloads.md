@@ -21,16 +21,12 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 
 * [PHP 5.5 on Ubuntu Desktop 13.10 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5-ubuntu-desktop-13.10-64bit-sse2.tar.bz2) *(Mint 16)*
 * [PHP 5.5 on Ubuntu Desktop 13.10 (32-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5-ubuntu-desktop-13.10-32bit-sse2.tar.bz2)
-
 * [PHP 5.4 on Ubuntu Desktop 13.04 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-ubuntu-desktop-13.04-64bit-sse2.tar.bz2) *(Mint 15)*
 * [PHP 5.4 on Ubuntu Desktop 13.04 (32-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-ubuntu-desktop-13.04-32bit-sse2.tar.bz2)
-
 * [PHP 5.4 on Ubuntu Server 12.04 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-ubuntu-server-12.04-64bit-sse2.tar.bz2)
 * [PHP 5.4 on Ubuntu Server 12.04 (32-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-ubuntu-server-12.04-32bit-sse2.tar.bz2)
 
 ## Windows
-
-**Note:** x64 builds are currently experimental
 
 ### Thread Safe DLLs
 
@@ -40,8 +36,6 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 * [PHP 5.3](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.3-win32-32bit-sse2-ts-vc9.zip)
 * [PHP 5.2](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.2-win32-32bit-sse2-ts-vc6.zip)
 
-* [PHP 5.5.8 and above (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.8-win32-64bit-sse2-ts-vc11.zip)
-* [PHP 5.5.0 to 5.5.7 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.7-win32-64bit-sse2-ts-vc11.zip)
 
 ### Non-Thread Safe DLLs
 
@@ -50,8 +44,19 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 * [PHP 5.4](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-win32-32bit-sse2-nts-vc9.zip)
 * [PHP 5.3](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.3-win32-32bit-sse2-nts-vc9.zip)
 
-* [PHP 5.5.8 and above (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.8-win32-64bit-sse2-nts-vc11.zip)
-* [PHP 5.5.0 to 5.5.7 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.7-win32-64bit-sse2-nts-vc11.zip)
+## Windows (64-bit)
+
+**Note:** x64 builds are currently experimental
+
+### Thread Safe DLLs
+
+* [PHP 5.5.8 and above](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.8-win32-64bit-sse2-ts-vc11.zip)
+* [PHP 5.5.0 to 5.5.7](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.7-win32-64bit-sse2-ts-vc11.zip)
+
+### Non-Thread Safe DLLs
+
+* [PHP 5.5.8 and above](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.8-win32-64bit-sse2-nts-vc11.zip)
+* [PHP 5.5.0 to 5.5.7](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.7-win32-64bit-sse2-nts-vc11.zip)
 
 ***
 [Complete listing at BitBucket](https://bitbucket.org/chung_leong/qb/)
