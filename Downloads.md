@@ -58,5 +58,9 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 * [PHP 5.5.8 and above](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.8-win32-64bit-sse2-nts-vc11.zip)
 * [PHP 5.5.0 to 5.5.7](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.7-win32-64bit-sse2-nts-vc11.zip)
 
+## Mac OSX (64-bit)
+
+* [PHP 5.3](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.3-osx-64bit.dmg)
+
 ***
 [Complete listing at BitBucket](https://bitbucket.org/chung_leong/qb/)
