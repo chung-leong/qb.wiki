@@ -19,10 +19,10 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 
 ### Ubuntu
 
-* [PHP 5.5 on Ubuntu Desktop 13.10 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5-ubuntu-desktop-13.10-64bit-sse2.tar.bz2) _(also Mint 16)_
+* [PHP 5.5 on Ubuntu Desktop 13.10 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5-ubuntu-desktop-13.10-64bit-sse2.tar.bz2) *(Mint 16)*
 * [PHP 5.5 on Ubuntu Desktop 13.10 (32-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5-ubuntu-desktop-13.10-32bit-sse2.tar.bz2)
 
-* [PHP 5.4 on Ubuntu Desktop 13.04 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-ubuntu-desktop-13.04-64bit-sse2.tar.bz2) _(also Mint 15)_
+* [PHP 5.4 on Ubuntu Desktop 13.04 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-ubuntu-desktop-13.04-64bit-sse2.tar.bz2) *(Mint 15)*
 * [PHP 5.4 on Ubuntu Desktop 13.04 (32-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-ubuntu-desktop-13.04-32bit-sse2.tar.bz2)
 
 * [PHP 5.4 on Ubuntu Server 12.04 (64-bit)](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-ubuntu-server-12.04-64bit-sse2.tar.bz2)
@@ -30,7 +30,7 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 
 ## Windows
 
-*Note:* x64 builds are currently experimental
+**Note:** x64 builds are currently experimental
 
 ### Thread Safe DLLs
 
