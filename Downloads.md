@@ -30,8 +30,8 @@ The larger package includes all Pixel Bender kernels that appears in the [[Pixel
 
 ### Thread Safe DLLs
 
-* [PHP 5.5.8 and above](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.8-win32-32bit-sse2-nts-vc11.zip)
-* [PHP 5.5 to 5.5.7](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.7-win32-32bit-sse2-nts-vc11.zip)
+* [PHP 5.5.8 and above](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.8-win32-32bit-sse2-ts-vc11.zip)
+* [PHP 5.5 to 5.5.7](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.5.7-win32-32bit-sse2-ts-vc11.zip)
 * [PHP 5.4](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.4-win32-32bit-sse2-ts-vc9.zip)
 * [PHP 5.3](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.3-win32-32bit-sse2-ts-vc9.zip)
 * [PHP 5.2](https://bitbucket.org/chung_leong/qb/downloads/qb-2.1-php-5.2-win32-32bit-sse2-ts-vc6.zip)
