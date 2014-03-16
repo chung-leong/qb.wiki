@@ -2,7 +2,7 @@ QB stands for “Quick Binary.” It’s a PHP extension designed to enable fast
 
 ![QB scheme](images/qb-scheme.png)
 
-QB performs code translation on a per-function basis. It does not affect in anyway code not specially marked. Interaction between PHP+QB functions and regular PHP code is basically seamless. After compilation, a PHP+QB function will appear as through it is an internal PHP function. A key design objective of QB is to let developers harness greater processing power than what baseline PHP offers without the risk involved in adopting a brand new platform. 
+QB performs code translation on a per-function basis. It does not affect in anyway code not specially marked. Interaction between PHP+QB functions and regular PHP code is basically seamless. A key design objective of QB is to let developers harness greater processing power than what baseline PHP offers without the risk involved in adopting a brand new platform. 
 
 # Potential Applications 
 
