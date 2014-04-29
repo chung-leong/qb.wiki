@@ -12,12 +12,6 @@ Zend Module Api No:      20090626
 Zend Extension Api No:   220090626
 ```
 
-On newer versions of OSX, the default C compiler is clang. Compiling QB using this compiler can be problematic. Set the compiler to gcc instead:
-
-```
-export CC=gcc
-```
-
 Run `./configure`. 
 
 Run `make` to build the extension. The process might take five to ten minutes.
