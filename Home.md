@@ -75,7 +75,13 @@
 	 * [[zend_version]]
   * Complex number function
      * [[cabs]]
+     * [[cacos]]
+     * [[cacosh]]
      * [[carg]]
+     * [[casin]]
+     * [[casinh]]
+     * [[catan]]
+     * [[catanh]]
      * [[ccos]]
      * [[ccosh]]
      * [[cdiv]]
