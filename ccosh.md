@@ -1,6 +1,6 @@
 ccosh - Hyperbolic cosine of complex number
 
-`float[2] ccosh( float[2] $x )`
+`float[2] ccosh( float[2] $z )`
 
 ccosh() returns the hyperbolic cosine of ***z***.
 
