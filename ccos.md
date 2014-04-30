@@ -1,6 +1,6 @@
 ccos - Cosine of complex number
 
-`float[2] ccos ( float[2] $x )`
+`float[2] ccos ( float[2] $z )`
 
 ccos() returns the cosine of ***z***. The ***z*** parameter is a complex number in radians.
 
