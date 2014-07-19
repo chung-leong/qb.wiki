@@ -1,1 +1,1 @@
-Matrices in QB are 2-dimensional arrays of either float32 or float64. Vectors ares 1-dimensional arrays. 
+Matrices in QB are 2-dimensional arrays of either float32 or float64. Vectors ares 1-dimensional arrays. Starting from QB v.2.3, you can declare variables as matrix**N**x**M**<float64> and vector**N**<float64>.
