@@ -1,4 +1,4 @@
-QB is not designed for handling text. As such, there is no actual string type. While you may declare a variable to be "string," in reality it is just an array of uint8.
+QB is not designed for handling text. As such, there is no actual string type. While you may declare a variable to be "string," in reality it is just an array of integers.
 
 The following code shows the true nature of strings in QB:
 
@@ -122,4 +122,6 @@ Where possible, the QB VM will reuse the bytes inside the string directly instea
 
 ###Unicode String###
 
-UTF-8 strings can be decoded to and from arrays of uint16 or uint32 using [[utf8_decode]] and [[utf8_encode]].
+Beginning from version 2.3, QB is capable of automatically decoding UTF-8 strings passed as parameters. The `string<base-type>` syntax is used to indicate a Unicode string. If base-type is uint16, QB will decode a  UTF-8 encoded string as an array of 16-bit integers. If base-type is uint32, it will decode it as 32-bit integers.
+
+When a Unicode string is echo'ed, it'll be first encoded as UTF-8.
