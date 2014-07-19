@@ -1,0 +1,1 @@
+In QB, complex numbers are represented as a two-element array of either float32 or float64. Beginning with QB v.2.3, you can use declare a variable to be of the type _complex_<_float32_> or _complex_<_float64_>. 
