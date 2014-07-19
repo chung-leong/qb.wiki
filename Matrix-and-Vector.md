@@ -1,0 +1,1 @@
+Matrices in QB are 2-dimensional arrays of either float32 or float64. Vectors ares 1-dimensional arrays. 
