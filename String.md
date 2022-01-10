@@ -41,7 +41,7 @@ QB never performs string-to-numeric conversion as the following example demonstr
   * @param string $s
   */
 function test($s) {
-  $s += 5; 
+  $s += 5;
   echo "$s\n";
 }
 
@@ -114,14 +114,14 @@ Result:
 [72, 101, 108, 108, 111, 63] [25928, 27756, 16239]
 ```
 
-A 16-bit integer takes up two bytes. A string with six bytes thus becomes an array with three uint16 elements. How the bytes are interpreted is platform dependent. x86 CPUs employ the little-endian scheme, where the first of the two bytes is the lower order byte. 'H' has the ASCII value 72 and 'e' has the value ASCII 101. The sequence "He" is therefore 72 + 101 * 256 = 25928. 
+A 16-bit integer takes up two bytes. A string with six bytes thus becomes an array with three uint16 elements. How the bytes are interpreted is platform dependent. x86 CPUs employ the little-endian scheme, where the first of the two bytes is the lower order byte. 'H' has the ASCII value 72 and 'e' has the value ASCII 101. The sequence "He" is therefore 72 + 101 * 256 = 25928.
 
 Conversion to the other primitive types work in the same manner. It's also possible to provide a string to a parameter that was declared as a multi-dimensional array, as long as the length of the string is compatible. As for example, if a parameter is declared to be float64[][8], the length of the string must be a multiple of 8 * sizeof(float64) = 64.
 
-Where possible, the QB VM will reuse the bytes inside the string directly instead of creating a copy. This means passing even very large arrays to a PHP+QB function can be done efficiently. 
+Where possible, the QB VM will reuse the bytes inside the string directly instead of creating a copy. This means passing even very large arrays to a PHP+QB function can be done efficiently.
 
-### Unicode String###
+### Unicode String
 
-Beginning from version 2.3, QB is capable of automatically decoding UTF-8 strings passed as parameters. The `string<base-type>` syntax is used to indicate a Unicode string. If base-type is uint16, QB will decode a  UTF-8 encoded string as an array of 16-bit integers. If base-type is uint32, it will decode it as 32-bit integers.
+Beginning from version 2.3, QB is capable of automatically decoding UTF-8 strings passed as parameters. The `string<base-type>` syntax is used to indicate a Unicode string. If base-type is uint16, QB will decode a UTF-8 encoded string as an array of 16-bit integers. If base-type is uint32, it will decode it as 32-bit integers.
 
 When a Unicode string is echo'ed, it'll be first encoded as UTF-8.
