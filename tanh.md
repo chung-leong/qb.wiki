@@ -4,11 +4,11 @@ tanh - Hyperbolic tangent
 
 tanh() returns the hyperbolic tangent of ***x***, defined as `sinh(x)/cosh(x)`.
 
-###Parameters:
+### Parameters:
 > ***x*** - The number to process. It can be a scalar or an array.
 
-###Return Value:
+### Return Value:
 The hyperbolic tangent of ***x***. If ***x*** is an array, then the return value will also be an array.
 
-###Version
+### Version
 1.0 and above.

@@ -4,11 +4,11 @@ sort - Sort an array
 
 sort() sorts an array. Elements will be arranged from lowest to highest when this function has completed. 
 
-###Parameters:
+### Parameters:
 > ***array*** - The array to sort.
 
-###Return Value:
+### Return Value:
 **true**
 
-###Version
+### Version
 1.0 and above. Starting from version 1.4, sort() is able to sort multi-dimensional arrays.

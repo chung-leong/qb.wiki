@@ -8,7 +8,7 @@ I – 2 ∗ dot(N, I) ∗ N
 ```
 N must already be normalized in order to achieve the desired result.
 
-###Version
+### Version
 1.0 and above.
 
 _(Language taken from OpenGL® ES 3.0 specification)_

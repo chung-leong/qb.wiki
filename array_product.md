@@ -4,11 +4,11 @@ array_product - Calculate the product  of values in an array
 
 array_product() returns the product of values in an array.
 
-###Parameters:
+### Parameters:
 > ***array*** - The input array.
 
-###Return Value:
+### Return Value:
 The product  of values in ***array***.
 
-###Version
+### Version
 1.0 and above.

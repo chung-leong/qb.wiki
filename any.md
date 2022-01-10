@@ -4,11 +4,11 @@ any - Check if any value in an array is true
 
 any() returns **true** if any element in ***list*** is true.
 
-###Parameters:
+### Parameters:
 > ***list*** - The array to check.
 
-###Return Value:
+### Return Value:
 True if any element in ***list*** is true; false otherwise.
 
-###Version
+### Version
 1.0 and above.

@@ -6,15 +6,15 @@ max - Find highest value
 
 If the first and only parameter is an array, max() returns the highest value in that array. If at least two parameters are provided, max() returns the largest of these values.
 
-###Parameters:
+### Parameters:
 > ***values*** - An array containing the values.
 
 > ***value1*** - The first value. 
 
 > ***value1*** - The second value. 
 
-###Return Value:
+### Return Value:
 The highest value of the parameters provided.
 
-###Version
+### Version
 1.0 and above.

@@ -4,14 +4,14 @@ cdiv - Divide one complex number by another
 
 cdiv() divide ***a*** by ***b*** and results the result.
 
-###Parameters:
+### Parameters:
 > ***a*** - The dividend. It can be one two-element array or an array of two-element arrays. ***a[0]*** should contain the real part and ***a[1]*** should contain the imaginary part.
 
 > ***b*** - The divisor. It can be one two-element array or an array of two-element arrays. ***b[0]*** should contain the real part and ***b[1]*** should contain the imaginary part.
 
-###Return Value:
+### Return Value:
 The quotient of ***a*** and ***b***. The size of the return value will match that of the larger of ***a*** and ***b***.
 
 
-###Version
+### Version
 1.0 and above. 

@@ -4,11 +4,11 @@ shuffle - Shuffle an array
 
 shuffle() randomizes the order of the elements in an array.
 
-###Parameters:
+### Parameters:
 > ***array*** - The array to shuffle.
 
-###Return Value:
+### Return Value:
 **true**
 
-###Version
+### Version
 1.0 and above.

@@ -4,11 +4,11 @@ exp2 - Exponential 2
 
 exp2() calculates 2 raised to the power of ***x***.
 
-###Parameters:
+### Parameters:
 > ***x*** - The exponent. It can be a scalar or an array.
 
-###Return Value:
+### Return Value:
 2 to the power of ***x***. If ***x*** is an array, the return value will also be an array.
 
-###Version
+### Version
 1.0 and above.

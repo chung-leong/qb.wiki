@@ -4,11 +4,11 @@ log2 - Base-2 logarithm
 
 log2() computes the base-2 logarithm of ***x***.
 
-###Parameters:
+### Parameters:
 > ***x*** - The number to process. It can be a scalar or an array.
 
-###Return Value:
+### Return Value:
 The logarithm of ***x*** to base 2. If ***x*** is an array, the return value will also be an array.
 
-###Version
+### Version
 1.0 and above.

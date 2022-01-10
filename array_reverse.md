@@ -4,13 +4,13 @@ array_reverse - Return an array with elements in reverse order
 
 array_reverse() takes an input array and returns a new array with the order of the elements reversed.
 
-###Parameters:
+### Parameters:
 > ***array*** - The input array.
 
-###Return Value:
+### Return Value:
 An array with the same contents as ***array*** in reversed order.
 
-###Examples:
+### Examples:
 ```
 /**
  * flip() - flip an image up-side-down
@@ -38,5 +38,5 @@ function mirror(&$image) {
 }
 ```
 
-###Version
+### Version
 1.0 and above.

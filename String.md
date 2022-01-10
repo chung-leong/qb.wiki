@@ -120,7 +120,7 @@ Conversion to the other primitive types work in the same manner. It's also possi
 
 Where possible, the QB VM will reuse the bytes inside the string directly instead of creating a copy. This means passing even very large arrays to a PHP+QB function can be done efficiently. 
 
-###Unicode String###
+### Unicode String###
 
 Beginning from version 2.3, QB is capable of automatically decoding UTF-8 strings passed as parameters. The `string<base-type>` syntax is used to indicate a Unicode string. If base-type is uint16, QB will decode a  UTF-8 encoded string as an array of 16-bit integers. If base-type is uint32, it will decode it as 32-bit integers.
 

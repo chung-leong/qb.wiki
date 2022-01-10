@@ -8,11 +8,11 @@ rgb2hsv() converts an array containing RGB values to corresponding values in the
 
 The range of hue is 0 to 360, while saturation and lightness vary from 0 to 1. If red, green, blue are the same (i.e. the pixel is grey), hue will be set to 0. 
 
-###Parameters:
+### Parameters:
 > ***pixel*** - The RGB values to convert. It can be a single three or four-element array or an array of such arrays.
 
-###Return Value:
+### Return Value:
 An array containing HSV values. The return value will have the same length as ***pixel***.
 
-###Version
+### Version
 1.4 and above.

@@ -4,11 +4,11 @@ array_unique - Remove duplicate values from an array
 
 array_unqiue() takes an input array and returns a new array without duplicate values. It can handle multidimensional arrays.
 
-###Parameters:
+### Parameters:
 > ***array*** - The input array.
 
-###Return Value:
+### Return Value:
 An array without duplicate values.
 
-###Version
+### Version
 1.0 and above. 

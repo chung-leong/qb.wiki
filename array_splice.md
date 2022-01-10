@@ -4,7 +4,7 @@ array_splice — Remove a portion of the array and replace it with something els
 
 array_splice() removes the elements designated by ***offset*** and ***length*** from ***input***, and replaces them with the elements of ***replacement***, if supplied.
 
-###Parameters
+### Parameters
 
 > ***input*** - The input array.
 
@@ -16,8 +16,8 @@ array_splice() removes the elements designated by ***offset*** and ***length*** 
 
 If ***offset*** and ***length*** are such that nothing is removed, then the elements from the replacement array are inserted in the place specified by ***offset***.
 
-###Return Values
+### Return Values
 An array consisting of the extracted elements.
 
-###Version
+### Version
 1.0 and above. Prior to version 2.0, neither ***offset*** or ***length*** can be negative. 

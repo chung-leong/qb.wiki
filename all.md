@@ -4,11 +4,11 @@ all - Check if all values in an array are true
 
 all() returns **true** if all elements in ***list*** are true.
 
-###Parameters:
+### Parameters:
 > ***list*** - The array to check.
 
-###Return Value:
+### Return Value:
 True if all elements in ***list*** are true; false otherwise.
 
-###Version
+### Version
 1.0 and above.

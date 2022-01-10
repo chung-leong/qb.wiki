@@ -4,11 +4,11 @@ rad2deg - Converts a number in radians to the degree equivalent
 
 rad2deg() converts ***x*** from radians to its degree equivalent.
 
-###Parameters:
+### Parameters:
 > ***x*** - The angular value in radians. It can be a scalar or an array.
 
-###Return Value:
+### Return Value:
 The degree equivalent of ***x***. If ***x*** is an array, the result value will also be an array.
 
-###Version
+### Version
 1.0 and above.

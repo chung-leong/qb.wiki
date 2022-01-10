@@ -4,11 +4,11 @@ rsort - Sort an array in reverse order
 
 rsort() sorts an array in reverse order. Elements will be arranged from highest to lowest when this function has completed. Starting from version 1.4, rsort() is able to sort multi-dimensional arrays
 
-###Parameters:
+### Parameters:
 > ***array*** - The array to sort.
 
-###Return Value:
+### Return Value:
 **true**
 
-###Version
+### Version
 1.0 and above.

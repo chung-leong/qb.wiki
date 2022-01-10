@@ -4,11 +4,11 @@ log10 - Base-10 logarithm
 
 log10() computes the base-10 logarithm of ***x***.
 
-###Parameters:
+### Parameters:
 > ***x*** - The number to process. It can be a scalar or an array.
 
-###Return Value:
+### Return Value:
 The logarithm of ***x*** to base 10. If ***x*** is an array, the return value will also be an array.
 
-###Version
+### Version
 1.0 and above.

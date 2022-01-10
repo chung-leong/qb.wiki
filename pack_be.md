@@ -4,11 +4,11 @@ pack_be - Pack a scalar into binary string in big-endian format
 
 pack_be() returns the binary representation in big-endian format of an integer or floating point number. Currently the function only accepts scalars.
 
-###Parameters
+### Parameters
 > ***num*** - The number to process.
 
-###Return Value
+### Return Value
 A binary string containing ***num***.
 
-###Version
+### Version
 1.0 and above.

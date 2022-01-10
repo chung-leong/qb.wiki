@@ -4,11 +4,11 @@ rgb_demult - Remove pre-multiplication from RGBA values
 
 rgb_demult() divides the red, blue, and green values of a pixel by its alpha value. It's used to reverse the effect of [[rgb_premult]]().
 
-###Parameters:
+### Parameters:
 > ***pixel*** - The RGBA values to convert. It can be a single four-element array or an array of such arrays.
 
-###Return Value:
+### Return Value:
 An array containing RGBA values that are no longer pre-multiplied. The return value will have the same length as ***pixel***.
 
-###Version
+### Version
 1.4 and above.

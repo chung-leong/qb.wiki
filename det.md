@@ -4,11 +4,11 @@ det - Matrix determinant
 
 det() returns the determinant of matrix ***m***.
 
-###Parameters:
+### Parameters:
 > ***m*** - The matrix. It can be a single two-dimensional array or an array of two-dimensional arrays. It must be a square matrix.
 
-###Return Value:
+### Return Value:
 Determinant of ***m***. If ***m*** contains multiple matrices, the return value will be an array.
 
-###Version
+### Version
 1.0 and above. Prior to version 2.0, det() only accepts 2x2, 3x3, and 4x4 matrices.

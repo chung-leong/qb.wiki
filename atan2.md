@@ -6,14 +6,14 @@ This function calculates the arc tangent of the two variables ***x*** and ***y**
 
 The function returns the result in radians, which is between -PI and PI (inclusive).
 
-###Parameters:
+### Parameters:
 > ***x*** - The denominator. It can be a scalar or an array.
 
 > ***y*** - The nominator. It can be a scalar or an array.
 
-###Return Value:
+### Return Value:
 The arc tangent of ***y*** / ***x*** in radians. If ***x*** or ***y*** is an array, the return value will also be an array, the size of which matches the larger of ***x*** and ***y***.
 
-###Version
+### Version
 1.0 and above. 
 

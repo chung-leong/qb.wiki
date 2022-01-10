@@ -6,7 +6,7 @@ array_resize() changes the dimensions of an variable-length array. Existing elem
 
 Only dimensions that were declared to be variable can be changed. If a dimension was declared to be fixed, you must either omit it or provide a constant number matching that in the type declaration. 
 
-###Parameters
+### Parameters
 
 > ***array*** - The array to resize.
 
@@ -14,10 +14,10 @@ Only dimensions that were declared to be variable can be changed. If a dimension
 
 > ***...*** - Additional dimensions. If omitted, a given dimension does not change.  
 
-###Return Value
+### Return Value
 None.
 
-###Example
+### Example
 
 ```php
 <?php
@@ -60,8 +60,8 @@ test_function();
 ?>
 ```
 
-###Notes
+### Notes
 If ***array*** had came from a GD image and the parameter was passed by reference, the image will be resize accordingly when the PHP+QB function returns. A fatal error will occur if the new width or height is zero.
 
-###Version
+### Version
 1.4 and above.

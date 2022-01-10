@@ -4,11 +4,11 @@ sqrt - Square root
 
 sqrt() computes the square root of ***x***.
 
-###PARAMETERS:
+### PARAMETERS:
 > ***x*** - The number to process. It can be a scalar or an array.
 
-###Return Values:
+### Return Values:
 The square root of ***x*** or NAN for negative numbers. If ***x*** is an array, the return value will also be an array.
 
-###Version
+### Version
 1.0 and above.

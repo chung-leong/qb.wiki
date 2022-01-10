@@ -4,14 +4,14 @@ is_infinite - Whether a value is infinite
 
 is_infinite() returns **true** if ***x*** is infinite and **false** otherwise.
 
-###Parameters:
+### Parameters:
 > ***x*** - The number to process. It can be a scalar or an array.
 
-###Return Value:
+### Return Value:
 **true*** or **false** depending on whether ***x*** is infinite. If ***x*** is an array, the return value will also be an array.
 
-###Notes
+### Notes
 is_infinite() _does not_ return -1 when ***x*** is **-INF**.
 
-###Version
+### Version
 1.0 and above.

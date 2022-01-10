@@ -4,7 +4,7 @@ round - Rounds a floating point number
 
 round() returns the rounded value of ***value*** to specified ***precision*** (number of digits after the decimal point). ***precision*** can be negative or zero (default).
 
-###Parameters:
+### Parameters:
 > ***value*** - The value to round.
 
 > ***precision*** - The optional number of decimal digits to round to.
@@ -18,13 +18,13 @@ round() returns the rounded value of ***value*** to specified ***precision*** (n
 
 >>**PHP_ROUND_HALF_ODD** - Round val to precision decimal places towards the next odd value.
 
-###Return Value:
+### Return Value:
 The rounded value
 
-###Note:
+### Note:
 The third parameter is available in the 5.2 version of the QB extension. The constants are, however, not defined.
 
 The function is significantly faster when ***precision*** and ***mode*** are omitted.
 
-###Version
+### Version
 1.0 and above.

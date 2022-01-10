@@ -10,15 +10,15 @@ sample_nearest - Nearest-neighbor interpolation
 
 sample_nearest() samples an image at ( ***x***, ***y*** ), returning the nearest pixel if the coordinates are off the grid.
 
-###Parameters:
+### Parameters:
 > ***image*** - The image to sample.
 
 > ***x*** - The horizontal position. It can be a scalar or an array.
 
 > ***y*** - The vertical position. It can be a scalar or an array.
 
-###Return Value:
+### Return Value:
 Pixel value at ( ***x***, ***y*** ). If either ***x*** or ***y*** is an array, multiple pixels are returned.
 
-###Version
+### Version
 1.0 and above.

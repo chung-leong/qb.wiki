@@ -12,7 +12,7 @@ else
 ```
 The input parameters for the incident vector I and the surface normal N must already be normalized to get the desired results.
 
-###Version
+### Version
 1.0 and above.
 
 _(Language taken from OpenGL® ES 3.0 specification)_
