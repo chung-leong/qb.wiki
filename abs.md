@@ -4,11 +4,11 @@ abs - Absolute value
 
 abs() returns the absolute value of ***x***.
 
-###Parameters:
+### Parameters:
 > ***x*** - The number to process. It can be a scalar or an array. Unsigned integers will be typecast to signed. 
 
-###Return Value:
+### Return Value:
 The absolute value of ***x***. If ***x*** is an array, the return value will also be an array.
 
-###Version
+### Version
 1.0 and above.
