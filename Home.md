@@ -1,7 +1,7 @@
 # QB Manual
 
 * [[Introduction]]
-* [[Differences between PHP and PHP&#43;QB]]
+* [[Differences between PHP and PHP＋QB]]
 * Installation
   * [[Linux|Installation on Linux]]
   * [[Mac OSX|Installation on Mac OSX]]
